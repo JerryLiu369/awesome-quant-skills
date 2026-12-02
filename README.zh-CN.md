@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-321-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-322-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 132 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 133 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 87 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
@@ -237,6 +237,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [StalkChain/fomo-mcp-api](https://github.com/StalkChain/fomo-mcp-api) - 支持 OAuth 的托管 MCP 服务，提供 Solana 代币持有人数据及跟踪交易者的资金流向，以及 Hyperliquid 资金费率和 K 线。可在 Claude、Codex、Cursor 和 Gemini CLI 中使用（部分查询消耗积分）。
 - [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) - Superior Trade 的开源技能与工具规范包，31 个 `SKILL.md`，可让 Agent 在 Hyperliquid 永续与 Polymarket 上编写、回测与部署策略。
 - [Uniswap/uniswap-ai](https://github.com/Uniswap/uniswap-ai) - Uniswap 官方 AI Skill 与 Claude Code 插件集，涵盖 Trading API 兑换集成、Uniswap v4 Hook 开发、CCA 拍卖、x402/MPP 任意代币支付与自动化定投/跟单工具。
+- [vike-io/vike-data-cli](https://github.com/vike-io/vike-data-cli) - CLI、52 个 `SKILL.md` skill 与远程 MCP 服务（`https://data.vike.io/mcp`），提供 Hyperliquid 按钱包群组的持仓分布、清算价位、顶级交易员与钱包画像，Polymarket 市场、交易员与 L2 订单簿存档，以及带标签的以太坊/BNB 钱包，适用于 Claude Code、Cursor、Codex 等；不执行下单（无需注册即可免费使用，每天 50 次请求；更高额度需付费套餐）。
 - [vooi-app/mcp](https://github.com/vooi-app/mcp) - 统一永续合约 MCP 服务，连接 Hyperliquid、Lighter、Aster、Kinetiq 四家，做跨所资金费率差套利。
 - [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) - Vybe Solana API 的 MCP 元数据与 3 个 Agent Skill，覆盖钱包分析、代币行情情报、转账追踪及无签名兑换交易构建（需付费 Vybe API Key 或 x402 按次付费）。
 - [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) - 预测市场套利引擎与 MCP 服务，跨 Kalshi、Polymarket 与 Solana 搜索扣除手续费后的无套利机会，含 12 个 `SKILL.md` 与交易前风控。
