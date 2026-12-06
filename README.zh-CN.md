@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-322-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-323-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@
 |:--|:--|--:|
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 133 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 87 |
-| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
+| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 56 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 18 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
@@ -437,6 +437,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) - 通过 REST API 将 AI Agent 连接至运行中 Freqtrade 加密货币交易机器人的 Python MCP 服务器，支持查询余额、持仓、收益统计及控制机器人启停与下单（需自备 Freqtrade 实例与 API 凭据）。
 - [longbridge/longbridge-mcp](https://github.com/longbridge/longbridge-mcp) - 长桥（Longbridge）官方 Rust MCP 服务器，支持本地 stdio/Docker 部署及托管 OAuth 2.1 端点（`https://mcp.longbridge.com`），覆盖美港A股及新加坡市场行情、期权、自选股与实盘交易（需长桥账户 OAuth 或 OpenAPI 凭据）。
 - [masdevid/mt5-quant](https://github.com/masdevid/mt5-quant) - 基于 Rust 开发的 MetaTrader 5 策略研发 MCP 服务器，可在 macOS/Linux（经 Wine）提供 89 个工具，支持 MQL5 EA 编译、回测、成交明细分析、参数优化与账户会话查询（需本地 MT5 终端与经纪商账号）。
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - 面向 BNB Chain 永续合约 DEX OursMeme 的托管远程 MCP 服务与桥接工具（含 48 个通用工具与 50 个币安 Agentic Wallet 工具），提供 Pyth 实时行情、资金费率与持仓量查询、下单预检确认门禁，以及 0-Fee 与 0.02% OI 平衡 Low-Fee 双模式免 Gas BTC、ETH 与全天候黄金永续合约交易（公开行情免 Key；交易执行支持测试网与限额会话确认）。
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - OKX 官方 Agent Trade Kit，内置 MCP 服务器（`packages/mcp`）与 CLI，支持现货、永续合约、交割合约、期权与网格策略交易以及 19 个行情和技术指标工具（交易需配置本地 OKX API 密钥；公开行情免 Key）。
 - [psyb0t/mt5-httpapi](https://github.com/psyb0t/mt5-httpapi) - 基于 Docker 与 QEMU/KVM Windows 虚拟机运行原生便携版 MetaTrader 5 终端的方案，通过 REST 与 MCP 接口（`mcpunifier/`）提供 K 线拉取、账户查询与程序化下单（需 MT5 经纪商账号与 Bearer 令牌）。
 - [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) - QuantConnect 官方远程托管 MCP 服务，支持 Claude 等助手直接在云端创建项目、编译代码、启动全量回测与部署实盘算法。
