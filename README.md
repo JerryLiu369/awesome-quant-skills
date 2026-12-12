@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-322-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-323-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 133 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 134 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 87 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 55 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 28 |
@@ -186,7 +186,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) - Local MCP server bundling CoinGecko, CoinMarketCap and DeFiLlama lookups (protocol TVL, ATH TVL, period changes) without requiring external API keys.
 - [AlgoVaultLabs/crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - Multi-venue derivatives intelligence MCP server with 20 pre-built Anthropic agent skills scanning cross-venue funding rate arbitrage across 7 perpetual exchanges.
 - [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) - Self-hosted Claude-powered AI trading terminal bundling 121+ skills across Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, and 5 EVM chains with x402 machine-to-machine payments (needs Anthropic/LLM and exchange or wallet credentials).
-- - [apex-exec-labs/perp-preflight](https://github.com/apex-exec-labs/perp-preflight) - Zero-dependency Python 3.10+ pre-flight diagnostic CLI and `SKILL.md` for Hyperliquid L1 (SpotMeta #308, `unifiedAccount` #346, HIP-3 #341/#342, canonical decimals, agent TTLs) and Bybit V5 (Tokyo RTT, clock skew, delistings, Decimal grid) (read-only; no API keys or credentials required).
+- [apex-exec-labs/perp-preflight](https://github.com/apex-exec-labs/perp-preflight) - Zero-dependency Python 3.10+ pre-flight diagnostic CLI and `SKILL.md` for Hyperliquid L1 (SpotMeta #308, `unifiedAccount` #346, HIP-3 #341/#342, canonical decimals, agent TTLs) and Bybit V5 (Tokyo RTT, clock skew, delistings, Decimal grid) (read-only; no API keys or credentials required).
 - [asterdex/aster-skills-hub](https://github.com/asterdex/aster-skills-hub) - Official Aster Finance `agentskills.io` skills for Aster Futures and Spot (testnet) APIs covering v1 HMAC / v3 EIP-712 authentication, order management, WebSocket streams, and wallet deposits for OpenClaw and compatible agents (needs Aster API/wallet credentials for private endpoints).
 - [awarexone/web3-bug-bounty-hunting-ai-skills](https://github.com/awarexone/web3-bug-bounty-hunting-ai-skills) - 11 Web3 smart contract security and bug-bounty `SKILL.md` modules synthesized from 2,749 Immunefi reports and 681 DeFiHackLabs reproductions, with Foundry PoC and triage templates.
 - [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) - Official Binance skills hub with 21 `SKILL.md` files giving agents an agentic-wallet surface for spot and perpetual orders, on-chain transfer tracking and Web3 DeFi interaction.
