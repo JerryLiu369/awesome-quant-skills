@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-324-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-325-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 135 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 136 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 87 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 55 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 28 |
@@ -252,6 +252,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted financial terminal MCP server providing 62+ agent tools across SEC EDGAR, 13F ownership, congressional disclosures, and FRED data.
 - [defeat-beta/defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) - Python library, MCP server and five SKILL.md skills (analyst, DCF, earnings preview, earnings analysis, earnings key data) offering an open-source drop-in replacement for Yahoo Finance market-data endpoints.
 - [eodhistoricaldata/eodhd-claude-skills](https://github.com/EodHistoricalData/eodhd-claude-skills) - Official EODHD Claude Code plugin with 13 SKILL.md skills (market overview, screener, options analyzer, earnings monitor, macro dashboard, portfolio risk) plus an OAuth MCP server covering 150k+ tickers on 70+ exchanges (needs an EODHD API token; the free tier is capped at 20 calls a day and full coverage requires a paid plan from USD 19.99/month).
+- [equibles/equibles-claude-plugin](https://github.com/equibles/equibles-claude-plugin) - Official Equibles plugin for Claude Code and Codex: one SKILL.md that routes stock research questions to workflows (earnings preview and recap, DCF, screens, 13F and insider ownership, credit) over the hosted OAuth MCP server at `https://mcp.equibles.com/mcp`, with each figure dated and sourced (needs a free [Equibles](https://equibles.com) account, 100 requests a day; supply-chain and options data need a paid plan).
 - [fatwang2/ibkr-cli](https://github.com/fatwang2/ibkr-cli) - `ibkr-cli` skill plus Python CLI for Interactive Brokers: IB Gateway or TWS setup and connection tests, quotes, historical bars, options chains and Greeks, scanners, orders, and account or portfolio monitoring (needs a running IB Gateway or TWS).
 - [himself65/finance-skills](https://github.com/himself65/finance-skills) - Open `agentskills.io` collection of financial analysis and trading skills (DCF/SOTP valuation, earnings preview/recap, estimate revisions, ETF premium/discount, options payoff, SEPA strategy) for Codex, Claude Code, and Cursor.
 - [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) - Suite of 11 Claude Code skills for US day trading backed by free public feeds (Yahoo Finance, Nasdaq Trader, SEC EDGAR, House Clerk): chart scanning, breaking news, entry/exit timing, 10,000-run session replay, and paper-default order staging (no API key or signup required).
