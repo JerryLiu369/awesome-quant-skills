@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-325-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-324-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 136 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 135 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 87 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
@@ -249,10 +249,9 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [alpacahq/cli](https://github.com/alpacahq/cli) - Alpaca 官方 Go 语言 CLI，附两份 SKILL.md（`alpaca-cli`、`alpaca-cli-regenerate`），覆盖安装、API Key 认证、profile 管理与脚本化股票/加密交易和行情调用（需要 Alpaca API Key）。
 - [AlphaGBM/skills](https://github.com/AlphaGBM/skills) - 27 个面向期权与股票研究的 `SKILL.md`，覆盖希腊字母归因、IV 分位排名、波动率曲面拟合与财报 IV Crush 回测（镜像于 `skills/global-equities/alphagbm-greeks/SKILL.md`、`skills/global-equities/alphagbm-vol-surface/SKILL.md`）。
 - [anthropics/financial-services](https://github.com/anthropics/financial-services) - Anthropic 官方金融服务参考 Agent、Skill 与数据连接器套件，面向投行、股票研究、私募股权与财富管理，同时提供 Claude Cowork 插件与 Managed Agent 模板（LSEG、S&P Global 等第三方连接器需对应机构数据源权限；镜像于 `skills/global-equities/dcf-model/SKILL.md`、`skills/global-equities/comps-analysis/SKILL.md`）。
-- [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自托管金融终端 MCP 服务，62+ agent 工具，覆盖 SEC EDGAR、13F 持仓、国会交易披露与 FRED 数据。
 - [defeat-beta/defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) - Python 库 + MCP 服务 + 5 份 SKILL.md（分析师、DCF、财报前瞻、财报分析、财报关键数据），作为 Yahoo Finance 行情接口的开源替代实现。
 - [eodhistoricaldata/eodhd-claude-skills](https://github.com/EodHistoricalData/eodhd-claude-skills) - EODHD 官方 Claude Code 插件，含 13 份 SKILL.md（市场概览、选股器、期权分析、财报监控、宏观看板、组合风险）与 OAuth MCP 服务，覆盖 70 多个交易所、15 万+ 标的（需 EODHD API token；免费档每天 20 次调用，完整覆盖需付费套餐，19.99 美元/月起）。
-- [equibles/equibles-claude-plugin](https://github.com/equibles/equibles-claude-plugin) - Equibles 官方插件，支持 Claude Code 与 Codex：一份 SKILL.md 将股票研究问题分派到对应工作流（财报前瞻与复盘、DCF、选股、13F 与内部人持仓、信用分析），数据来自托管的 OAuth MCP 服务 `https://mcp.equibles.com/mcp`，每个数字均注明日期与来源（需免费 [Equibles](https://equibles.com) 账户，每天 100 次请求；供应链与期权数据需付费套餐）。
+- [equibles/equibles-claude-plugin](https://github.com/equibles/equibles-claude-plugin) - Equibles 官方插件，支持 Claude Code 与 Codex：一份 SKILL.md 将股票研究问题分派到对应工作流（财报前瞻与复盘、DCF、选股、13F 与内部人持仓、信用分析），数据来自托管的 OAuth MCP 服务 `https://mcp.equibles.com/mcp`，每个数字均注明日期与来源（需免费 [Equibles](https://equibles.com) 账户，每天 100 次请求；供应链与期权数据需付费套餐）；另有可自托管的 MCP 服务 [daniel3303/Equibles](https://github.com/daniel3303/Equibles)。
 - [fatwang2/ibkr-cli](https://github.com/fatwang2/ibkr-cli) - `ibkr-cli` 技能与 Python CLI，面向 Interactive Brokers：IB Gateway/TWS 配置与连通性测试、行情、历史 K 线、期权链与 Greeks、扫描器、下单及账户与组合监控（需本机运行 IB Gateway 或 TWS）。
 - [himself65/finance-skills](https://github.com/himself65/finance-skills) - 遵循 `agentskills.io` 开放标准的金融分析与交易 Skill 集合，涵盖 DCF/SOTP 估值、财报前瞻与复盘、预期修正、ETF 折溢价、期权收益图与 SEPA 策略，支持 Codex、Claude Code 与 Cursor。
 - [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) - 面向美股日内交易的 11 个 Claude Code Skill 套件，基于 Yahoo Finance、Nasdaq Trader、SEC EDGAR 等公开数据源实现形态扫描、突发新闻追踪、买卖时机与万次模拟回放，默认仅纸面交易（免注册、免 API key）。
