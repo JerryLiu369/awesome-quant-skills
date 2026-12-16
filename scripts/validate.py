@@ -9,7 +9,6 @@ from __future__ import annotations
 import argparse
 import glob
 import json
-import os
 import re
 import sys
 from dataclasses import asdict, dataclass
@@ -23,6 +22,8 @@ REQUIRED_ROOT_FILES = [
     "README.md",
     "README.zh-CN.md",
     "llms.txt",
+    "llms-full.txt",
+    "catalog.json",
 ]
 
 SELF_REPO_SLUG = "jerryliu369/awesome-quant-skills"
@@ -96,16 +97,13 @@ def extract_external_repo_slugs(markdown_text: str) -> list[str]:
     """Extract external owner/repo slugs from directory entries / GitHub links."""
     slugs: list[str] = []
     for line in markdown_text.splitlines():
-        # Focus on list-item directory entries or general GitHub repo links
         for m in GITHUB_REPO_RE.finditer(line):
             owner, repo = m.group(1), m.group(2)
-            # Strip trailing .git if present
             if repo.endswith(".git"):
                 repo = repo[:-4]
             slug = f"{owner}/{repo}"
             if slug.lower() == SELF_REPO_SLUG:
                 continue
-            # Ignore template placeholder
             if slug.lower() == "owner/repo":
                 continue
             slugs.append(slug)
@@ -153,7 +151,6 @@ def run_validations(
         )
     )
 
-    # Read core docs if present
     def read_text(rel: str) -> str:
         p = root / rel
         return p.read_text(encoding="utf-8") if p.is_file() else ""
@@ -274,9 +271,11 @@ def run_validations(
 
     # 6. Duplicate external owner/repo slugs
     dup_errors: list[str] = []
-    for doc_name, doc_text in [("README.md", readme_en), ("README.zh-CN.md", readme_zh)]:
+    en_slugs = extract_external_repo_slugs(readme_en)
+    zh_slugs = extract_external_repo_slugs(readme_zh)
+    for doc_name, slugs in [("README.md", en_slugs), ("README.zh-CN.md", zh_slugs)]:
         seen: dict[str, str] = {}
-        for slug in extract_external_repo_slugs(doc_text):
+        for slug in slugs:
             key = slug.lower()
             if key in seen:
                 dup_errors.append(
@@ -374,21 +373,31 @@ def run_validations(
         )
     )
 
-    # 10. skills/README.md catalog is up to date with the mirrored skills
-    catalog_errors: list[str] = []
+    # Import build_catalog helper once for Checks 10 & 12
+    build_catalog_mod = None
+    build_catalog_import_err: str | None = None
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
-        import build_catalog
+        import build_catalog as _bc
 
-        out = root / "skills" / "README.md"
-        if build_catalog.ROOT.resolve() != root.resolve():
-            catalog_errors.append("catalog check skipped: --root differs from script repo")
-        elif not out.exists() or out.read_text(encoding="utf-8") != build_catalog.build():
-            catalog_errors.append(
-                "skills/README.md is stale; run: python3 scripts/build_catalog.py"
-            )
+        build_catalog_mod = _bc
     except Exception as exc:  # noqa: BLE001
-        catalog_errors.append(f"catalog build failed: {exc}")
+        build_catalog_import_err = f"catalog build import failed: {exc}"
+
+    # 10. skills/README.md catalog is up to date with the mirrored skills
+    catalog_errors: list[str] = []
+    if build_catalog_mod is None:
+        catalog_errors.append(build_catalog_import_err or "catalog build import failed")
+    else:
+        try:
+            out = root / "skills" / "README.md"
+            expected_skills_readme = build_catalog_mod.build_skills_readme(root)
+            if not out.exists() or out.read_text(encoding="utf-8") != expected_skills_readme:
+                catalog_errors.append(
+                    "skills/README.md is stale; run: python3 scripts/build_catalog.py"
+                )
+        except Exception as exc:  # noqa: BLE001
+            catalog_errors.append(f"skills/README.md build failed: {exc}")
     results.append(
         CheckResult(
             name="skills_catalog_up_to_date",
@@ -399,12 +408,15 @@ def run_validations(
 
     # 11. Hand-written counts (hero "entries-N" badge, "At a glance" table) match actual entries
     count_errors: list[str] = []
+    en_stated_total: int | None = None
     for rel, text in (("README.md", readme_en), ("README.zh-CN.md", readme_zh)):
         section_counts = count_entries_per_h2(text)
         glance_rows = [(m.group(1), int(m.group(2))) for m in GLANCE_ROW_RE.finditer(text)]
         if not glance_rows:
             count_errors.append(f"{rel}: at-a-glance table not found")
         total = sum(section_counts.get(a, 0) for a, _ in glance_rows)
+        if rel == "README.md":
+            en_stated_total = total
         badge = re.search(r"badge/(?:entries|%E6%9D%A1%E7%9B%AE)-(\d+)-", text)
         if not badge:
             count_errors.append(f"{rel}: missing entries-N badge")
@@ -425,6 +437,78 @@ def run_validations(
             name="readme_stated_counts",
             passed=not count_errors,
             details=count_errors or ["Entries badge and at-a-glance table counts match actual entries."],
+        )
+    )
+
+    # 12. All generated catalog artifacts (skills/README.md, catalog.json, llms-full.txt) exist, validate & match
+    artifact_errors: list[str] = []
+    catalog_json_path = root / "catalog.json"
+    llms_full_path = root / "llms-full.txt"
+    skills_readme_path = root / "skills" / "README.md"
+
+    if not catalog_json_path.is_file():
+        artifact_errors.append("Missing catalog.json; run: python3 scripts/build_catalog.py")
+    else:
+        try:
+            parsed_catalog = json.loads(catalog_json_path.read_text(encoding="utf-8"))
+            stats = parsed_catalog.get("stats", {})
+            if en_stated_total is not None and stats.get("total_entries") != en_stated_total:
+                artifact_errors.append(
+                    f"catalog.json stats.total_entries={stats.get('total_entries')} != README entry count {en_stated_total}"
+                )
+            if stats.get("mirrored_skills") != len(skill_paths):
+                artifact_errors.append(
+                    f"catalog.json stats.mirrored_skills={stats.get('mirrored_skills')} != {len(skill_paths)}"
+                )
+        except Exception as exc:  # noqa: BLE001
+            artifact_errors.append(f"catalog.json is invalid JSON: {exc}")
+
+    if not llms_full_path.is_file():
+        artifact_errors.append("Missing llms-full.txt; run: python3 scripts/build_catalog.py")
+
+    if build_catalog_mod is None:
+        artifact_errors.append(build_catalog_import_err or "catalog build import failed")
+    else:
+        try:
+            expected_artifacts = [
+                ("skills/README.md", skills_readme_path, build_catalog_mod.build_skills_readme(root)),
+                ("catalog.json", catalog_json_path, build_catalog_mod.build_catalog_json(root)),
+                ("llms-full.txt", llms_full_path, build_catalog_mod.build_llms_full(root)),
+            ]
+            for rel_name, file_path, expected_content in expected_artifacts:
+                if file_path.is_file() and file_path.read_text(encoding="utf-8") != expected_content:
+                    artifact_errors.append(
+                        f"{rel_name} is stale; run: python3 scripts/build_catalog.py"
+                    )
+        except Exception as exc:  # noqa: BLE001
+            artifact_errors.append(f"catalog artifact generation failed: {exc}")
+
+    results.append(
+        CheckResult(
+            name="catalog_artifacts_up_to_date",
+            passed=not artifact_errors,
+            details=artifact_errors
+            or ["skills/README.md, catalog.json, and llms-full.txt are valid and up to date."],
+        )
+    )
+
+    # 13. Exact GitHub URL set parity between README.md and README.zh-CN.md
+    en_url_set = {f"https://github.com/{s.lower()}" for s in en_slugs}
+    zh_url_set = {f"https://github.com/{s.lower()}" for s in zh_slugs}
+    url_parity_errors: list[str] = []
+    only_en = sorted(en_url_set - zh_url_set)
+    only_zh = sorted(zh_url_set - en_url_set)
+    for u in only_en:
+        url_parity_errors.append(f"Present in README.md only: {u}")
+    for u in only_zh:
+        url_parity_errors.append(f"Present in README.zh-CN.md only: {u}")
+
+    results.append(
+        CheckResult(
+            name="readme_url_set_parity",
+            passed=not url_parity_errors,
+            details=url_parity_errors
+            or [f"Exact GitHub repo URL set matches ({len(en_url_set)} unique URLs) between README.md and README.zh-CN.md."],
         )
     )
 

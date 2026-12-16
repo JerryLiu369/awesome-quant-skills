@@ -33,6 +33,11 @@ One line per repo, one category only (never list a repo twice):
 Add the entry to **both** `README.md` and `README.zh-CN.md` in the same section, with the same link target.
 The Chinese file may translate the description; link counts must stay identical (the validator checks this). When you add or remove an entry, also update the `entries-N` badge and the matching row of the "At a glance" table in both READMEs (also validator-checked).
 
+### Validator rules to watch out for
+
+- **`no_duplicate_repos`**: Every external `https://github.com/<owner>/<repo>` URL (case-insensitive) may appear **at most once** in `README.md` and **at most once** in `README.zh-CN.md`. When cross-referencing a listed repo (e.g., in `Starter Stacks` or notes), use **bold `Owner/Repo` text**, internal `#anchor` links, or local `skills/<category>/<name>/SKILL.md` paths instead of repeating its GitHub URL.
+- **`count_entries_per_h2`**: The validator counts every line beginning with `- [` under each directory `##` heading (outside fenced code blocks) and checks those totals against the "At a glance" table and `entries-N` badge. Never use `- [` bullets inside directory `##` sections for prose notes, sub-lists, or starter tables.
+
 ## Adding a mirrored skill (optional)
 
 1. Copy the upstream `SKILL.md` to `skills/<category>/<name>/SKILL.md`. Frontmatter needs `name` and `description`.
@@ -40,12 +45,12 @@ The Chinese file may translate the description; link counts must stay identical 
 3. Add a row to the table in [NOTICE.md](NOTICE.md): local path, upstream `Owner/Repo`, upstream license. Never relicense to MIT.
 4. Reference the path in both READMEs, and bump the mirror count everywhere it appears
    (`README.md`, `README.zh-CN.md`, `llms.txt`).
-5. Regenerate the catalog: `python3 scripts/build_catalog.py` (writes `skills/README.md`; never edit it by hand).
+5. Regenerate the catalog and machine-readable indexes: `python3 scripts/build_catalog.py` (writes `skills/README.md`, `catalog.json`, and `llms-full.txt`; never edit any of them by hand).
 
 ## Validate locally
 
 ```bash
-python3 scripts/build_catalog.py          # regenerate skills/README.md
+python3 scripts/build_catalog.py          # regenerate skills/README.md, catalog.json, llms-full.txt
 python3 scripts/build_catalog.py --check  # exit 1 if stale
 python3 scripts/validate.py               # all checks must PASS
 bash -n scripts/install_skill.sh          # if you touched the installer

@@ -1,39 +1,55 @@
 # Awesome Quant Skills
 
-> A curated directory of agent skills, quant MCP servers, and skill-native
-> systems for quantitative finance, systematic research, and algorithmic
-> trading. For humans and AI agents. Research/education only — not investment
-> advice; default to paper trading and human approval (see SECURITY.md).
+> Curated directory of 362 agent skills, quant MCP servers, CLI toolkits, frameworks,
+> and evaluation benchmarks for quantitative finance, systematic research, and algorithmic trading.
+> Research & educational use only — default to paper trading and human approval (see [SECURITY.md](SECURITY.md)).
 
-- Repo: https://github.com/JerryLiu369/awesome-quant-skills
-- Full guide: README.md (start at Quickstart). License details: NOTICE.md.
-- Own curation: MIT. Mirrored skills under `skills/` keep upstream licenses.
+- Repository: https://github.com/JerryLiu369/awesome-quant-skills
+- Human guides: [README.md](README.md) (English) · [README.zh-CN.md](README.zh-CN.md) (中文)
+- Mirrored skills catalog: [skills/README.md](skills/README.md) (45 mirrored `SKILL.md` files)
+- Attribution & licenses: [NOTICE.md](NOTICE.md) · Safety policy: [SECURITY.md](SECURITY.md) · Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Own curation license: MIT. Mirrored skills under `skills/` retain their upstream licenses.
 
-## Layout (stable contract)
+## For AI Agents: Choose Your Index
 
-- `skills/<category>/<name>/SKILL.md` — 45 mirrored skills, `SKILL.md`-only
-  excerpts; each file has an `Imported from` header with its upstream source.
-  Frontmatter always has `name` + `description`.
-- `skills/README.md` — generated catalog of all mirrored skills (description,
-  upstream, license per category). Rebuild with `python3 scripts/build_catalog.py`
-  (`--check` fails if stale); never edit by hand.
-- `scripts/install_skill.sh` — helper installer for local mirrored skills
-  (e.g. `./scripts/install_skill.sh ctp-api --target claude`;
-  `--list` prints skills by category).
-- Categories: `alpha-factors`, `backtesting-audit`, `china-markets`,
-  `crypto-web3`, `global-equities`, `portfolio-risk`.
-- README directory sections (link-only upstream repos, no local copy):
-  Vertical Market Stacks (China A-Shares & Futures, Crypto & Web3, US &
-  Global Equities), Universal Quant Pipeline (Data Ingestion, Alpha
-  Generation, Portfolio & Risk, Backtesting & Safety, Execution & Routing),
-  Quant MCP Servers (Market Feeds, Broker Gateways), Skill-Native Frameworks,
-  Agent Evaluation & Benchmarks, Miscellaneous. Entries without a `mirrored at`
-  note are link-only.
-- `NOTICE.md` — the mirror-to-upstream index table (local path, upstream,
-  license status). `SECURITY.md` — safe defaults for money-moving tools.
+- **Structured filtering & search**: Read [`catalog.json`](catalog.json).
+  - `schema_version`, `repo`, `stats` (`total_entries`, `mirrored_skills`, `sections`, `subsections`)
+  - `entries[]`: `{id, repo, url, section, subsection, description_en, description_zh, types, auth_hint, mirrored_path, archived}`
+    - `types`: subset of `["skill", "mcp", "cli", "framework", "benchmark"]`
+    - `auth_hint`: `"keyless" | "api_key" | "paid" | "broker_account" | "unspecified"`
+  - `mirrored_skills[]`: `{install_id, frontmatter_name, category, path, upstream_url, license, standalone, companion_refs, description}`
+- **Compact single-file full dump**: Read [`llms-full.txt`](llms-full.txt) (all 362 entries + 45 mirrored skills in ~70 KB plain Markdown).
+- **Regenerate & verify artifacts**: `python3 scripts/build_catalog.py` (`--check` fails if stale) and `python3 scripts/validate.py`.
 
-## Compatibility
+## Installing Mirrored Skills (45 Local Mirrors)
 
-Skills follow the open `SKILL.md` convention and load in Claude Code,
-OpenCode, Codex, Cursor, OpenClaw, Hermes, and other compatible harnesses;
-only the install path differs (e.g. `~/.claude/skills/` for Claude Code).
+Mirrors live at `skills/<category>/<install_id>/SKILL.md` across 6 categories:
+`alpha-factors`, `backtesting-audit`, `china-markets`, `crypto-web3`, `global-equities`, `portfolio-risk`.
+Check `standalone` in `catalog.json` or `--list --json`: skills with `companion_refs` expect helper files upstream (see each file's `Imported from:` header).
+
+```bash
+# Machine-readable list of all 45 mirrored skills (includes install_id, frontmatter_name, standalone)
+./scripts/install_skill.sh --list --json
+
+# Install by directory name OR YAML frontmatter name (supports multiple items + --symlink)
+./scripts/install_skill.sh <id> --target <claude|hermes|codex|opencode|cursor|openclaw|gemini>
+./scripts/install_skill.sh ctp-api deep-analysis EdgarTools --target hermes --symlink
+```
+
+Supported `--target` paths:
+- `claude` -> `~/.claude/skills`
+- `hermes` -> `~/.hermes/skills`
+- `codex` -> `~/.codex/skills`
+- `opencode` -> `~/.config/opencode/skills`
+- `cursor` -> `~/.cursor/skills`
+- `openclaw` -> `~/.openclaw/skills`
+- `gemini` -> `~/.gemini/skills`
+- `agents` -> `~/.agents/skills`
+- `custom:<path>` -> `<path>`
+
+## Directory Map
+
+- **Vertical Market Stacks**: China A-Shares & Domestic Futures, Crypto & Web3 Markets, US & Global Equities
+- **Universal Quant Pipeline**: Data Ingestion & Market Feeds, Alpha Generation & Factor Mining, Portfolio & Risk Allocation, Backtesting & Safety Auditing, Execution & Order Routing
+- **Quant MCP Servers**: Market Feeds & Fundamentals, Broker & Exchange Gateways
+- **Skill-Native Quant Frameworks** · **Agent Evaluation & Benchmarks** · **Miscellaneous & Other Skills**

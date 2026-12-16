@@ -19,7 +19,9 @@ jobs:
           python-version: '3.11'
 
       - name: Validate repository & mirrored SKILL.md files
-        run: python scripts/validate.py
+        run: |
+          python scripts/validate.py
+          bash -n scripts/install_skill.sh
 
   link-check:
     runs-on: ubuntu-latest

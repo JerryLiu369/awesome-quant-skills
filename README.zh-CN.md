@@ -5,11 +5,11 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-326-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-362-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
-<a href="#-快速上手">快速上手</a> · <a href="skills/README.md">技能目录</a> · <a href="#-按垂直市场分类">目录</a> · <a href="#-量化-mcp-服务">MCP 服务</a> · <a href="#-参与贡献">参与贡献</a>
+<a href="#-快速上手">快速上手</a> · <a href="#-场景化起步组合">起步组合</a> · <a href="skills/README.md">技能目录</a> · <a href="#-按垂直市场分类">目录</a> · <a href="#-量化-mcp-服务">MCP 服务</a> · <a href="#-参与贡献">参与贡献</a>
 
 [English](README.md) | **中文**
 
@@ -24,11 +24,11 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 136 |
-| ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 88 |
-| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
-| 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
-| 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 18 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 156 |
+| ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 94 |
+| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 61 |
+| 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
+| 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 19 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
 
 **图例：**带 `mirrored at` 标注的条目在 [`skills/`](skills/) 下有本地 `SKILL.md` 副本（见[技能目录](skills/README.md)），其余为纯链接。
@@ -72,15 +72,29 @@ flowchart LR
 **使用镜像 skill（30 秒）：**
 
 1. 在 [`skills/`](skills/) 里挑一个。布局固定为 `skills/<分类>/<名称>/SKILL.md`；逐 skill 许可见 [NOTICE.md](NOTICE.md)。
-2. 把 skill 文件夹拷到你的 harness 的 skills 目录——如 Claude Code 用 `~/.claude/skills/`（其他 harness 路径不同，查各自文档）。
+2. 使用 `./scripts/install_skill.sh` 或 `cp -r` 将 skill 文件夹安装到你的 agent harness（7 个支持目标与默认路径见下表）。
 3. 让 agent 调用它——默认先 paper 交易（见 [SECURITY.md](SECURITY.md)）。
 
 ```bash
-# 示例：把 CTP 期货 skill 装进 Claude Code
-cp -r skills/china-markets/ctp-api ~/.claude/skills/
-# 或使用安装脚本（支持 claude、hermes、codex、opencode、agents 或 all）
+# 单 skill 安装（或手动复制：cp -r skills/china-markets/ctp-api ~/.claude/skills/）
 ./scripts/install_skill.sh ctp-api --target claude
+# 一条命令安装多个 skill
+./scripts/install_skill.sh ctp-api backtesting-bias-avoidance --target hermes
+# 以 JSON 输出全部 45 个本地镜像 skill 清单
+./scripts/install_skill.sh --list --json
 ```
+
+**支持的 Harness（7 大目标）：**
+
+| Harness | 安装参数 | 默认 Skill 路径 |
+|:--|:--|:--|
+| Claude Code | `--target claude` | `~/.claude/skills/` |
+| Codex | `--target codex` | `~/.codex/skills/` |
+| OpenCode | `--target opencode` | `~/.config/opencode/skills/` |
+| Hermes | `--target hermes` | `~/.hermes/skills/` |
+| Cursor | `--target cursor` | `~/.cursor/skills/` |
+| OpenClaw | `--target openclaw` | `~/.openclaw/skills/` |
+| Gemini CLI | `--target gemini` | `~/.gemini/skills/` |
 
 **使用目录链接：** 下面条目都是上游仓库（skill、MCP 服务、框架），不是本仓代码。MCP 服务：在你的 MCP 配置里注册、用自己的 API key，先只读；skill 仓库：同上拷 `SKILL.md`。注册长这样（具体 command 与 env key 以各上游 README 为准——真 key 绝不提交）：
 
@@ -95,15 +109,32 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 }
 ```
 
-**对号入座：** A 股/期货交易员 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场) + 资金费率/Pine 镜像；美股研究员 → [美股区](#美股与全球股票) + EDGAR/FRED + [回测审计](#4-回测与安全审计)。
+**对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**读到这里的 agent：** 镜像与上游的对照表在 [NOTICE.md](NOTICE.md)；每个镜像文件头还有 `Imported from` 精确上游路径。正文里的 `mirrored at` 标注了哪些目录条目有本地拷贝。机器可读摘要见 [llms.txt](llms.txt)。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 362 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+
+---
+
+## 🧭 场景化起步组合
+
+*按真实投研工作流搭配目录条目（点击章节锚点跳转）与可一键安装的本地镜像 `SKILL.md` 套件。*
+
+| 实战场景 | 目录核心推荐 | 本地镜像 Skill | 一键安装命令 |
+|:--|:--|:--|:--|
+| **1. A 股投研与量化选股** | **simonlin1212/a-stock-data**、**aahl/mcp-aktools**、**ZhuLinsen/alphasift**、**wbh604/UZI-Skill**（[中国 A 股](#中国-a-股与境内期货)、[行情与基本面](#行情与基本面)） | [`a-stock-data`](skills/china-markets/a-stock-data/SKILL.md)、[`wencai-screener`](skills/china-markets/wencai-screener/SKILL.md)、[`uzi-deep-analysis`](skills/china-markets/uzi-deep-analysis/SKILL.md)、[`ashare-pre-st-filter`](skills/china-markets/ashare-pre-st-filter/SKILL.md) | `./scripts/install_skill.sh a-stock-data wencai-screener uzi-deep-analysis --target hermes` |
+| **2. 美股与全球基本面/量化研究** | **dgunning/edgartools**、**anthropics/financial-services**、**gadicc/yahoo-finance2**、**alpacahq/alpaca-skills**（[美股与全球股票](#美股与全球股票)、[数据接入](#1-数据接入与行情)） | [`edgar-financials`](skills/global-equities/edgar-financials/SKILL.md)、[`dcf-model`](skills/global-equities/dcf-model/SKILL.md)、[`comps-analysis`](skills/global-equities/comps-analysis/SKILL.md)、[`llmquant-equities`](skills/global-equities/llmquant-equities/SKILL.md) | `./scripts/install_skill.sh edgar-financials dcf-model comps-analysis --target claude` |
+| **3. 加密合约与预测市场** | **ccxt/ccxt**、**DefiLlama/defillama-skills**、**Blave-TW/blave-agent**、**cryptuon/polybot**（[加密与 Web3 市场](#加密与-web3-市场)） | [`ccxt-python`](skills/crypto-web3/ccxt-python/SKILL.md)、[`perp-funding-basis`](skills/crypto-web3/perp-funding-basis/SKILL.md)、[`defillama-yields`](skills/crypto-web3/defillama-yields/SKILL.md)、[`okx-dex-market`](skills/crypto-web3/okx-dex-market/SKILL.md) | `./scripts/install_skill.sh ccxt-python perp-funding-basis defillama-yields --target codex` |
+| **4. 回测构建与防过拟合审计门禁** | **quantskills/skill-backtesting-bias-avoidance**、**saksham10arora-dotcom/quant-skills**、**QuantJourneyOrg/quantjourney-bt**、**mnemox-ai/tradememory-protocol**（[回测与安全审计](#4-回测与安全审计)） | [`backtesting-bias-avoidance`](skills/backtesting-audit/backtesting-bias-avoidance/SKILL.md)、[`backtest-review`](skills/backtesting-audit/backtest-review/SKILL.md)、[`data-quality-audit`](skills/backtesting-audit/data-quality-audit/SKILL.md)、[`vectorbt-backtest`](skills/backtesting-audit/vectorbt-backtest/SKILL.md) | `./scripts/install_skill.sh backtesting-bias-avoidance backtest-review data-quality-audit --target hermes` |
+| **5. 端到端多智能体量化流水线** | **TauricResearch/TradingAgents**、**microsoft/RD-Agent**、**ginlix-ai/LangAlpha**、**AojdevStudio/Finance-Guru**（[Skill 原生量化框架](#-skill-原生量化框架)、[组合与风险配置](#3-组合与风险配置)） | [`factor-mining-pandaai`](skills/alpha-factors/factor-mining-pandaai/SKILL.md)、[`alpha-zoo`](skills/alpha-factors/alpha-zoo/SKILL.md)、[`openquant-trading`](skills/portfolio-risk/openquant-trading/SKILL.md)、[`backtesting-bias-avoidance`](skills/backtesting-audit/backtesting-bias-avoidance/SKILL.md) | `./scripts/install_skill.sh factor-mining-pandaai openquant-trading backtesting-bias-avoidance --target opencode` |
+
+<p align="right"><a href="#top">⬆ 回到顶部</a></p>
 
 ---
 
 ## 📑 目录
 
 - [快速上手](#-快速上手)
+- [场景化起步组合](#-场景化起步组合)
 - [按垂直市场分类](#-按垂直市场分类)
   - [中国 A 股与境内期货](#中国-a-股与境内期货)
   - [加密与 Web3 市场](#加密与-web3-市场)
@@ -123,6 +154,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [参与贡献](#-参与贡献)
 - [免责声明](#-免责声明)
 - [许可证](#-许可证)
+- [Star 趋势](#star-趋势)
 
 ---
 
@@ -139,6 +171,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [aliwangzai/myquant-dev](https://github.com/aliwangzai/myquant-dev) - 掘金量化 Claude Code Skill，内置 29 篇 GM SDK 参考，指导 Agent 编写合规的事件驱动策略（订阅、多周期查询、回测配置、委托执行）。
 - [charliedream1/ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) - 自托管 AI 股票交易平台，其 skills 层提供 10 个 `quant-*` SKILL.md 工作流（个股分析、回测复核、Alpha 挖掘、市场状态研究、A 股多空辩论、ETF 与盘面复盘），统一调用项目自带的数据、回测与 HTML 报告服务。
 - [CharmYue/ashare-mcp](https://github.com/CharmYue/ashare-mcp) - 基于 FastMCP 与 AKShare（Baostock/Tushare 降级）的 A 股数据 MCP，覆盖涨跌停池、龙虎榜、融资融券、筹码分布与三大报表公告。
+- [coo-moon/quanti](https://github.com/coo-moon/quanti) - 开源 A 股量化交易系统，内置防前视因子 DSL、模拟 T+1/涨跌停/印花税的回测引擎、PaperBroker 模拟盘、19 工具 stdio MCP 服务（`quanti mcp`）、CLI 及 `stock_analyze` 技能（需 Tushare Token 或切换 AKShare，默认模拟盘）。
 - [dfkai/xtquantai](https://github.com/dfkai/xtquantai) - 面向 QMT 投研终端的 Agent Skills，其中 `qmt-inner-backtest` 把因子研究转成 QMT 原生截面回测，内含 Barra 风格处理与防未来函数检查。
 - [dustinliang666-blip/lava-mcp](https://github.com/dustinliang666-blip/lava-mcp) - 熔岩 Lava：托管式 Streamable HTTP MCP、REST API 与 `SKILL.md`，以只读结构化数据提供 A 股个股与概念板块消息面热度（热门概念、相关标的、要点摘要、日频热度面板），支持 Claude Code、Cursor、Codex 等 MCP 客户端（按请求计费的 API key，首充赠送代金券）。
 - [electkismet/eltdx](https://github.com/electkismet/eltdx) - Rust 驱动的通达信（TDX）A 股行情协议 Python 库、HTTP/WebSocket 接口与 MCP 服务，支持快照、分时、逐笔、K 线与集合竞价数据（非商业学习与数据研究许可）。
@@ -167,7 +200,9 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [sencloud/futures_mcp](https://github.com/sencloud/futures_mcp) - 境内商品与金融期货 MCP 服务，整合 AKShare 行情、多指标技术分析与 DeepSeek 解析。
 - [shaoxing-xie/openclaw-data-china-stock](https://github.com/shaoxing-xie/openclaw-data-china-stock) - 面向 OpenClaw 的中国市场数据底座：行情采集与 58 项指标计算，加上 7 份分析类 SKILL.md（技术面、市场扫描、资金流、基本面、宏观、策略回测、盘中哨兵），覆盖 A 股、ETF、指数、期权与资金流。
 - [shinnytech/tqsdk-python](https://github.com/shinnytech/tqsdk-python) - 天勤官方 SDK，内嵌 agent skill（`skills/china-markets/tqsdk-trading/SKILL.md`），支持 CTP 期货/期权事件循环与保证金交易。
+- [shouldnotappearcalm/a-share-mcp](https://github.com/shouldnotappearcalm/a-share-mcp) - 零配置只读 A 股 FastMCP 服务器，整合 Baostock、新浪与腾讯数据源，提供盘中实时行情、历史 K 线、技术指标、财务报表与宏观数据查询（完全免费无需密钥）。
 - [shouldnotappearcalm/a-share-skill](https://github.com/shouldnotappearcalm/a-share-skill) - 面向 Claude Code 等 Agent 运行时的 A 股量化选股与模拟交易 Skill 集合，覆盖实时行情、K 线技术指标、多周期均线回踩策略与模拟账户撮合交易。
+- [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) - 自托管 A 股量化工作台（Tick Stock Panel），通过带作用域权限控制的 `tsp_mcp_server` MCP stdio 服务暴露行情查询、策略与告警检索、回测及模拟盘执行能力（需本地部署工作台并配置 `TSP_TOKEN`）。
 - [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) - 面向 Claude Code 等 AI 编程助手的 A 股全栈数据 Skill，覆盖 15 层架构、87 个端点与 34 个数据源（K 线、逐笔、财务、资金流向、公告、ETF 期权、宏观、期货及可转债；除 iwencai X-Claw 鉴权外免 API key；镜像于 `skills/china-markets/a-stock-data/SKILL.md`）。
 - [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) - 本地优先的 A 股、美股与港股投研工作台，集成 35 层 168 个数据端点，提供自选持仓跟踪、每日复盘、产业研究、多空辩论与回测能力（需要接入 Claude Code、Codex、WorkBuddy 或模型 API）。
 - [songshuquant/ssquant](https://github.com/songshuquant/ssquant) - 国内期货 CTP 量化框架，仓库根目录的 SKILL.md 与 `ai_agent/` 指南约束 agent 只通过 `StrategyAPI` 编写策略，覆盖回测、SIMNOW 仿真与 CTP 实盘，并处理 888/777 主力连续合约复权。
@@ -175,14 +210,20 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [waditu-tushare/skills](https://github.com/waditu-tushare/skills) - Tushare 官方 Skill 包（`tushare` 与 `tushare-data` 两份 SKILL.md），把中文自然语言请求转成可执行的 Tushare Pro 取数流程，覆盖 A 股、指数、ETF、财务、估值、资金流与宏观数据（需要 Tushare Pro token）。
 - [Wangshengyang2004/myquant-mcp](https://github.com/Wangshengyang2004/myquant-mcp) - 基于掘金量化 GM API 的 MCP 服务与配套 `SKILL.md`，覆盖 A 股行情、基本面、持仓、T+0 日内交易与仿真/实盘委托。
 - [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) - 覆盖 A 股、港股与美股的个股深度分析 Skill，融合 66 位投资评审视角、9 大流派、22 维数据与 22 种机构研究方法并输出 HTML 报告，兼容 Claude Code、Hermes Agent 与 WorkBuddy（镜像于 `skills/china-markets/uzi-deep-analysis/SKILL.md`）。
+- [Weaxs/stock-analysis-plugin](https://github.com/Weaxs/stock-analysis-plugin) - 中文优先的股票投研插件，内置 26 个 `SKILL.md` 技能（缠论、龙头战法、底部放量、回测等）与纯标准库 83 工具 JSON-RPC MCP 服务，支持 A 股、港股与美股行情财报及回测（基础行情免密钥，Tushare/Tavily 密钥可选）。
 - [xiongcp/stock-skill](https://github.com/xiongcp/stock-skill) - 符合 Agent Skills 规范的 `kline-structure-chart` 技能包，为 Claude Code、Codex、Hermes Agent、Cursor 与 Gemini CLI 提供 A 股/港股/美股 K 线结构识别、三重屏障风控、15 日波动区间与无前视偏差回测。
 - [xxbbzy/ptrade-agent-skills](https://github.com/xxbbzy/ptrade-agent-skills) - 面向 Claude Code 与 Codex 的专用 `SKILL.md` 套件（镜像于 `skills/china-markets/ptrade-strategy-writing/SKILL.md`），带静态 AST 检查，用于编写与审查 PTrade 机构交易算法。
+- [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) - 面向 A 股、港股与美股的威科夫量价分析智能体，内置 `intraday-radar` 与 `trade-review` 技能、终端 CLI 及 MCP 工具集成与审批风控（需 LLM API Key，仅作投研分析）。
+- [Yourdaylight/stock_datasource](https://github.com/Yourdaylight/stock_datasource) - 基于 Tushare 构建的本地化财经数据库与多 Agent A 股投研系统，提供 `mcp_server.py` 服务、CLI 及 5 个 `SKILL.md` 工作流，支持选股、组合管理与策略回测（需 Tushare Token 与 LLM API Key）。
 - [yywx55/qmt-trade-mcp](https://github.com/yywx55/qmt-trade-mcp) - QMT/xtquant MCP 服务，工具分为行情组（快照、除权因子、交易日历）与交易组（委托、撤单、持仓），通过 SSE 暴露。
 - [zer0quant/zer0share](https://github.com/zer0quant/zer0share) - A 股、期货与期权数据本地化管道（Tushare Pro 拉取后按分区存 Parquet，用 DuckDB 以 Tushare 风格的 `pro_api` 查询），并附 `zer0share-data` 技能：查询全部离线完成，不消耗 Tushare 积分。
 - [zhangchiep/joinquant-skill](https://github.com/zhangchiep/joinquant-skill) - 面向 Claude Code 的聚宽 API 参考 Skill，覆盖策略生命周期回调、定时任务、复权与滑点设置、财务数据查询与下单函数。
 - [zhangxiangliang/stock-api](https://github.com/zhangxiangliang/stock-api) - TypeScript 股票行情工具库与 MCP 服务，支持通过 Node.js、浏览器、CLI 与 MCP 查询来自腾讯、新浪和东方财富的 A 股、港股、美股及场内基金行情。
+- [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) - 覆盖美、港、A 股、日、韩、台、印七大市场的开源量化选股引擎，结合 YAML 多因子筛选、公告排雷重排、next_open T+N 基准回测，并提供 SKILL.md、CLI 与 14 工具 STDIO MCP 服务（可选 LLM 密钥，纯只读）。
+- [ZICXR/A-Stock-Skills](https://github.com/ZICXR/A-Stock-Skills) - 专为 Claude Code 设计的 A 股分析技能集，包含 10 个核心 `SKILL.md` 与可执行 Python CLI，覆盖多源行情容灾、Parquet 缓存、技术分析、量化选股、交易复盘与报告生成，不接入实盘券商账户（公开源免费，Tushare Token 可选）。
 
 ### 加密与 Web3 市场
+- [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) - 面向 Kalshi 预测市场的端到端 MCP 服务器，默认运行于 Kalshi 沙盒环境，支持市场发现、结算规则 PDF 解析及订单管理（需配置 Kalshi 沙盒或生产 RSA 凭据）。
 - [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) - 本地 MCP 服务，聚合 CoinGecko、CoinMarketCap 与 DeFiLlama（协议 TVL、历史峰值、周期变动），无需外部 API Key。
 - [AlgoVaultLabs/crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - 多场所衍生品情报 MCP 服务，内置 20 个 Anthropic agent skill，扫描 7 家永续合约交易所的跨所资金费率套利。
 - [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) - 基于 Claude 的自托管 AI 交易终端，内置 121+ Skill，覆盖 Polymarket、Kalshi、Binance、Hyperliquid、Solana DEX 与 5 条 EVM 链并支持 x402 机器支付（需要 Anthropic/LLM 与交易所或钱包凭据）。
@@ -191,6 +232,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [awarexone/web3-bug-bounty-hunting-ai-skills](https://github.com/awarexone/web3-bug-bounty-hunting-ai-skills) - 11 个 Web3 智能合约安全与漏洞赏金 `SKILL.md` 技能模块，基于 2,749 份 Immunefi 报告与 681 个 DeFiHackLabs 复现案例构建，含 Foundry PoC 与分诊模板。
 - [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) - 币安官方 Skills 仓库，21 个 `SKILL.md`，为 Agent 提供 agentic 钱包、现货与合约下单、链上转账追踪及 Web3 DeFi 交互能力。
 - [bitget-wallet-ai-lab/bitget-wallet-skill](https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill) - 轻量自包含的 Bitget Wallet AI Agent Skill，支持 7 条 EVM 链与 Solana 上的代币发现、防操纵安全检测、跨链桥与 Gasless 兑换，默认采用人工确认签名。
+- [Blave-TW/blave-agent](https://github.com/Blave-TW/blave-agent) - 支持 Claude Code 与 Codex 接入的开源桌面量化基础设施，集成 MCP 控制、前视偏差检测、MCPT 置换检验、样本外滚动验证、含手续费回测及多交易所模拟/实盘交易（模拟盘免密钥，实盘需交易所 API Key）。
 - [BlockRunAI/blockrun-mcp](https://github.com/BlockRunAI/blockrun-mcp) - 提供 19 个 MCP 工具的服务端，涵盖行情、链上数据、X/Twitter、网络检索与 Polymarket 实盘交易（按次通过 USDC x402 钱包或 BlockRun API key 付费调用）。
 - [bowtieddevil/degenbot](https://github.com/BowTiedDevil/degenbot) - Rust 核心加 Python PyO3 封装的 EVM MEV 与 DEX 套利引擎，支持 Uniswap V2/V3/V4、Curve V1、Balancer V2 与 Aave V3，并附带 `.agents/skills/bot-telemetry/SKILL.md`。
 - [brandononchain/opentrade](https://github.com/brandononchain/opentrade) - 支持 7×24 加密微结构、Pine Script v6 策略合成与高频交易启发式的 agent skill。
@@ -202,6 +244,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [coinbase/agentkit](https://github.com/coinbase/agentkit) - Coinbase 开发者平台的链上 Agent 框架，提供钱包管理与 Swap/借贷/价格源的 action provider，覆盖 Base、EVM 与 Solana，并附原生 MCP 智能钱包服务。
 - [coinglass-official/coinglass-api-skills](https://github.com/coinglass-official/coinglass-api-skills) - CoinGlass 官方 `SKILL.md` 技能路由与子技能规范，覆盖合约资金费率、未平仓量、清算数据、L2 盘口、期权、ETF 资金流及链上指标（需付费 CoinGlass API 套餐）。
 - [coinpaprika/dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp) - DexPaprika 的 MCP 服务，提供多链 DEX 分析：流动性池 TVL、交易量、价格冲击与历史 OHLCV。
+- [cryptuon/polybot](https://github.com/cryptuon/polybot) - 面向 Polymarket 与 Kalshi 的智能体预测市场交易框架，默认启用模拟盘与人工审批门控 MCP 服务（`MCP_REQUIRE_APPROVAL=true`），提供 CLI 与 Claude Code 技能（模拟盘免密钥，实盘需审批与平台凭据）。
 - [darknavysecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) - 面向 Claude Code 与 Codex 的 Web3 安全 `SKILL.md` 技能套件，涵盖 Solidity 合约审计、Go/Rust/C++ 链客户端审计及链上攻击交易溯源分析。
 - [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) - 官方 agent skill（`yield-strategies`、`defi-data`、`flows-and-events`，镜像于 `skills/crypto-web3/defillama-yields/SKILL.md`、`skills/crypto-web3/defillama-data/SKILL.md`、`skills/crypto-web3/defillama-flows/SKILL.md`），连接 DefiLlama 查协议 TVL、DEX 量、收益与代币解锁。
 - [dex-original/okx-agent-trade-kit](https://github.com/dex-original/okx-agent-trade-kit) - AI agent 交易套件与 MCP 服务（`okx-trade-mcp`），11 个模块 145 个工具，覆盖现货与衍生品算法下单。
@@ -214,12 +257,16 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [gate/gate-skills](https://github.com/gate/gate-skills) - Gate.io 官方 Skill 市场与 Gate CEX Skill 2.0，包含 6 个核心 Skill、376 条 CLI 命令路径（交易、理财、资产、子账户、返佣、机器人）及 Gate Pay x402 MCP 集成（私有查询与交易需 Gate CLI 及 Gate API 凭据）。
 - [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) - GMGN 官方 OpenAPI 技能包，19 个 `SKILL.md`，覆盖聪明钱追踪、钱包盈亏、代币安全审计及 Solana/Base/以太坊上的 Swap 与条件单。
 - [guzus/dr-manhattan](https://github.com/guzus/dr-manhattan) - 类 CCXT 风格的预测市场统一 Python 库，支持 Polymarket、Kalshi、Limitless、Opinion 与 Predict.fun 的做市、订单跟踪、WebSocket 行情与数据分析（实盘交易需对应平台 API key）。
+- [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) - 面向 Hyperliquid 与币安合约的自托管 AI 交易竞技场与因子挖掘平台，内置 86 个因子、表达式引擎及 9 个模块化 `SKILL.md` 工作流（支持 Hyperliquid 测试网模拟交易，实盘需自备交易所与 LLM API Key）。
 - [helius-labs/core-ai](https://github.com/helius-labs/core-ai) - Helius 的 Solana AI 工具集，包含 `helius-mcp`（链上资产、交易解析、优先费率）与 24 个 `SKILL.md`（含 DFlow 路由）。
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) - 多资产交易 agent 框架，原生 `SKILL.md` 打包，含永续资金费率期现基差套利 skill（`skills/crypto-web3/perp-funding-basis/SKILL.md`；镜像于 `skills/alpha-factors/alpha-zoo/SKILL.md`、`skills/china-markets/ashare-pre-st-filter/SKILL.md`）。
+- [hugoguerrap/crypto-claude-desk](https://github.com/hugoguerrap/crypto-claude-desk) - 基于 Claude Code 的多智能体加密货币投研插件，编排 7 个专业子代理、8 个 `SKILL.md` 工作流与 66 个 MCP 工具，涵盖 CCXT 交易所、DefiLlama、Polymarket 与市场微观结构分析及模拟盘追踪（公开行情免密钥）。
+- [hummingbot/condor](https://github.com/hummingbot/condor) - Hummingbot 官方开源 AI 交易智能体编排框架，内置 34 个 `SKILL.md` 策略与回测规范以及 `condor` / `mcp-hummingbot` stdio MCP 服务，通过 Hummingbot API 管理多交易所执行（需配合 Hummingbot API 实例与交易所凭据）。
 - [jesseliverse01/perpetual-arbitrage-skill](https://github.com/Jesseliverse01/perpetual-arbitrage-skill) - 永续合约资金费率套利 `SKILL.md`，附带 Python 实时扫描与可运行回测脚本，覆盖 Hyperliquid 与主流 CEX 的资金费率收割、期现基差及跨所 Delta 中性价差策略。
 - [jup-ag/agent-skills](https://github.com/jup-ag/agent-skills) - Jupiter 官方生态 `agentskills.io` Skill 与插件包，为 Claude Code 与 Codex 提供 Solana 兑换、Jupiter Lend 借贷与代币认证集成工作流。
 - [kukapay/crypto-liquidations-mcp](https://github.com/kukapay/crypto-liquidations-mcp) - 推送 Binance 合约爆仓 cascade 与委托规模分布的 FastMCP 流服务，用于市场压力检测。
 - [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) - 经 Jupiter Ultra API 执行 Solana DEX 兑换的专用 MCP 服务，支持报价生成、滑点容忍与优先费控制。
+- [machina-sports/sports-skills](https://github.com/machina-sports/sports-skills) - 开源 Agent Skills 套件（34 个 `SKILL.md`）、Python SDK、CLI 与 MCP 服务，覆盖 Kalshi、Polymarket 预测市场及体育赛事实时数据，默认只读免密钥，并提供需用户自控钱包的可选 Polymarket 交易技能。
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) - 支持 60+ EVM 兼容链的 MCP 服务器，提供 22 个工具与 10 个提示词模板，覆盖余额查询、ERC-20/NFT 读取、ENS 解析、合约调用与交易（ABI 获取可选配 Etherscan Key）。
 - [mirror29/openfinclaw-cli](https://github.com/mirror29/openfinclaw-cli) - 面向多 agent 环境的即插即用加密研究、回测、模拟交易 skill 集成。
 - [mncrftfrcnm/mexc-agent-trading-skills](https://github.com/mncrftfrcnm/mexc-agent-trading-skills) - MEXC 官方现货与合约 REST/WebSocket API 的 Agent 技能包，包含 12 个 `SKILL.md` 文件，支持行情查询、签名请求、测试下单与实盘执行（需 MEXC API 凭据）。
@@ -230,9 +277,11 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [pmxt-dev/pmxt](https://github.com/pmxt-dev/pmxt) - 类 CCXT 风格的预测市场统一 API 与可自托管 SDK，支持 Polymarket、Kalshi、Opinion 与 Limitless 的行情获取与交易路由（实盘交易需对应预测市场平台凭据）。
 - [qedgen/solana-skills](https://github.com/QEDGen/solana-skills) - 面向 Solana 程序的形态化验证与审计 `SKILL.md` 套件，基于 `.qedspec` 规范生成属性测试、Kani 验证与 Lean 4 证明（深度证明搜索可选配付费 Mistral/Aristotle API Key）。
 - [runesleo/polymarket-toolkit](https://github.com/runesleo/polymarket-toolkit) - 面向 Polymarket 交易员画像的 CLI、MCP 服务器与 3 个 `SKILL.md` 工作流，支持地址画像、含手续费 PnL 核算与 Brier 校准评分，直连公开接口无需 API Key。
+- [sendaifun/skills](https://github.com/sendaifun/skills) - SendAI 官方 Solana 生态 Agent Skills 市场，收录 49 个 `SKILL.md` 技能模块，涵盖 Birdeye、CoinGecko、DFlow、deBridge 与 Arcium 等 DeFi 与链上数据协议（鉴权视具体协议技能而定）。
 - [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) - 连接 AI agent 与 Solana 协议的基础开源工具包，60+ action（Jupiter、Raydium、Orca、Meteora、Drift）。
+- [sendaifun/solana-mcp](https://github.com/sendaifun/solana-mcp) - SendAI 官方基于 `solana-agent-kit` 构建的 Solana 链上 MCP 服务器，向 Claude 等客户端暴露代币查询、DEX 兑换、借贷及钱包交互工具（链上签名交易需配置 Solana RPC 与钱包私钥）。
 - [Senpi-ai/senpi-skills](https://github.com/Senpi-ai/senpi-skills) - 面向 Hyperliquid 永续的开源技能库，15 个 `SKILL.md`，覆盖市场脉搏、聪明钱流向、资金费率、仓位管理与风控护栏。
-- [sieblyio/agent-skills](https://github.com/sieblyio/agent-skills) - MIT `SKILL.md` for Claude Code, Codex, Cursor and OpenClaw that guides agents writing JavaScript/TypeScript integrations with the open-source Siebly SDKs (Binance, OKX, Bitget, Gate, KuCoin, Kraken, Coinbase, Hyperliquid) for REST, WebSocket streams and WebSocket API requests. Docs: https://sieblyio.github.io/docs/
+- [sieblyio/agent-skills](https://github.com/sieblyio/agent-skills) - MIT 开源 `SKILL.md` 技能，面向 Claude Code、Codex、Cursor 与 OpenClaw，指导 Agent 使用开源 Siebly SDK（覆盖 Binance、OKX、Bitget、Gate、KuCoin、Kraken、Coinbase、Hyperliquid）编写 REST、WebSocket 行情流与 WebSocket API 的 JavaScript/TypeScript 集成代码（文档：https://sieblyio.github.io/docs/）。
 - [signalcheckerhq/mcp-server](https://github.com/signalcheckerhq/mcp-server) - 远程 MCP 服务器（流式 HTTP：https://signalcheckerhq.org/mcp），基于 Coinbase 真实小时价格提供 5 个只读工具：按手续费回放加密交易信号、强平价格、仓位大小、近约 1,000 个小时入场中哪些杠杆存活，以及 12 个币种的每日杠杆上限（无需 API 密钥）。
 - [smartcontractkit/chainlink-agent-skills](https://github.com/smartcontractkit/chainlink-agent-skills) - Chainlink 官方 `agentskills.io` 规范 Skill 集，覆盖 CRE 工作流、CCIP 跨链协议、多链 Data Feeds、Data Streams、代币化基金 ACE 合规及节点运维诊断。
 - [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) - Solana 基金会官方开发 Agent Skill（`SKILL.md`），涵盖 `@solana/kit`、Anchor、Pinocchio、Codama IDL 生成及 Surfpool/LiteSVM 测试等现代 Solana 开发工作流。
@@ -247,6 +296,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 
 ### 美股与全球股票
 - [AhaSignals/value-investor-skill](https://github.com/AhaSignals/value-investor-skill) - 面向 Claude Code 与 Codex 的美股非金融企业研究 skill：输入公司名获取 SEC 财务数据与历史行情，扫描现金流和历史 PE，校验来源哈希并断网重放，附可复算的微软财务案例；仅供研究。
+- [alpacahq/alpaca-skills](https://github.com/alpacahq/alpaca-skills) - Alpaca 官方面向 Claude Code 与 Codex 的即插即用 SKILL.md 技能包，覆盖历史回测、Broker API 对接以及模拟盘优先的 CLI/MCP 交易流程（需 Alpaca API 密钥，支持模拟盘模式）。
 - [alpacahq/cli](https://github.com/alpacahq/cli) - Alpaca 官方 Go 语言 CLI，附两份 SKILL.md（`alpaca-cli`、`alpaca-cli-regenerate`），覆盖安装、API Key 认证、profile 管理与脚本化股票/加密交易和行情调用（需要 Alpaca API Key）。
 - [AlphaGBM/skills](https://github.com/AlphaGBM/skills) - 27 个面向期权与股票研究的 `SKILL.md`，覆盖希腊字母归因、IV 分位排名、波动率曲面拟合与财报 IV Crush 回测（镜像于 `skills/global-equities/alphagbm-greeks/SKILL.md`、`skills/global-equities/alphagbm-vol-surface/SKILL.md`）。
 - [anthropics/financial-services](https://github.com/anthropics/financial-services) - Anthropic 官方金融服务参考 Agent、Skill 与数据连接器套件，面向投行、股票研究、私募股权与财富管理，同时提供 Claude Cowork 插件与 Managed Agent 模板（LSEG、S&P Global 等第三方连接器需对应机构数据源权限；镜像于 `skills/global-equities/dcf-model/SKILL.md`、`skills/global-equities/comps-analysis/SKILL.md`）。
@@ -264,11 +314,13 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [octagonai/skills](https://github.com/OctagonAI/skills) - Octagon 的 67 份 SKILL.md，覆盖三大报表、分析师预期、电话会分析、债务条款与估值，全部通过 Octagon MCP 服务执行（需 Octagon API Key；有免费额度，重度使用按量计费）。
 - [oft3r/agentic-trading-desk](https://github.com/Oft3r/agentic-trading-desk) - 面向股票与 ETF 的个人交易台：SKILL.md 工作流配纯标准库 Python 指标脚本（EMA、RSI、MACD、TRIX、布林带）与三支柱打分模型，数据经 Robinhood MCP 获取（需开通 Robinhood MCP）。
 - [pseudo-longinus/quant-buddy-skills](https://github.com/pseudo-longinus/quant-buddy-skills) - 覆盖美/港股行情、宏观指标与多资产筛选的全套基建 skill（镜像于 `skills/china-markets/quant-buddy/SKILL.md`；需商业 API 后端）。
+- [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research) - 面向 Claude Code 的美股投研插件，通过单一斜杠命令生成涵盖基本面、技术指标与风险评估的结构化个股研报（仅研究分析，无需外部 API 密钥）。
 - [rollingsirius/equity-research-skill](https://github.com/rollingSirius/equity-research-skill) - 单技能个股研究框架，按九章结构产出机构级研报（商业模式、护城河、财务、估值、目标价、多空逻辑），自带行业参考资料与出报告脚本。
 - [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) - 面向 Claude Code / Codex 的免 auth 行情 skill，50+ 接口，覆盖 CBOE 期权 Greeks、0DTE 资金流与 38 家央行政策利率。
 - [star23/day1global-skills](https://github.com/star23/Day1Global-Skills) - 五个打包技能（us-value-investing、tech-earnings-deepdive、us-market-sentiment、macro-liquidity、btc-bottom-model），基于 ROE 可持续性、负债安全、自由现金流质量与护城河四维度框架，用于美股与宏观研判。
 - [staskh/trading_skills](https://github.com/staskh/trading_skills) - 面向美股与期权交易者的 Claude Skill 与 23 工具 MCP 服务，覆盖多头/PMCC 扫描、期权希腊字母、财报风险、PDF 研报生成及盈透证券（IBKR）展期与持仓管理（可选 TWS 或 IB Gateway 接入盈透证券持仓管理功能）。
 - [stocktwits/stocktwits-mcp](https://github.com/stocktwits/stocktwits-mcp) - 官方 StockTwits MCP 服务，免 auth 推送散户情绪分、热门 ticker 与社群热度动量。
+- [trading212-labs/agent-skills](https://github.com/trading212-labs/agent-skills) - Trading 212 官方 Agent 技能包，支持 Claude Code 与 OpenClaw 查询持仓、订单历史并执行模拟盘或实盘股票下单（需 Trading 212 API 凭据；设置 T212_ENV=demo 可启用模拟盘）。
 - [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) - 零运行时依赖的 34 个美股投研结构化分析框架合集，适用于 Claude Code、Cursor、Gemini CLI、GitHub Copilot 与 ChatGPT（无需 API key 与付费订阅）。
 - [zen-tradings/retail-skills-us](https://github.com/zen-tradings/retail-skills-us) - 面向美股散户的 skill：规则执行、税损收割与零售算法配置。
 
@@ -297,6 +349,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) - 宏观趋势挖掘 Agent Skill，聚合 Polymarket、Kalshi、CFTC 机构持仓、SEC 内部人交易、美债收益率曲线与央行基准利率等 13 个金融数据源进行多维概率推断。
 - [kylefu8/tradingview-akshare-mcp](https://github.com/kylefu8/tradingview-akshare-mcp) - 基于 AKShare 与 TradingView 指标的技术分析 MCP 服务，多源兜底。
 - [lefterisloukas/edgar-crawler](https://github.com/lefterisloukas/edgar-crawler) - 学术级 SEC EDGAR 抽取引擎（WWW 2025），把 10-K、10-Q、8-K 转为干净的分 item JSON。
+- [massive-com/ai](https://github.com/massive-com/ai) - Massive.com（原 Polygon.io）官方 AI 插件与技能套件，面向 Claude Code 与 Cursor 提供 REST/WebSocket/Flat-File 行情接入、期权分析、回测与数据准确性检查工作流（需 MASSIVE_API_KEY）。
 - [pedrobraiti/market-research-mcp](https://github.com/pedrobraiti/market-research-mcp) - Scout MCP 服务，向 agent 开放 62 个研究工具，数据源全部免费且无需 Key：行情、基本面、技术面、期权隐含波动率、含 XBRL 财务的 SEC 文件、宏观、新闻与情绪，另含加密现货 OHLCV、资金费与持仓量、DeFi TVL 与收益率；多数工具支持 as_of 指定时点、返回带类型的结构化数据。
 - [quantskills/quantskills](https://github.com/quantskills/quantskills) - 金融 agent 的全景生态导航与标准取数工作流。
 - [raidery/quant-skills](https://github.com/raidery/quant-skills) - 量化 skill 包，含 `skills/china-markets/wencai-screener/SKILL.md`，经 `pywencai` 做自然语言选股。
@@ -329,6 +382,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 ### 3. 组合与风险配置
 *资金分配、仓位 sizing、风险平价与动态再平衡。*
 - [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) - 68 个交易 skill，含 Kelly 仓位公式、状态识别与滑点建模（量化工具包取向；与上文 tradermonty 同名但无关的项目）。
+- [AojdevStudio/Finance-Guru](https://github.com/AojdevStudio/Finance-Guru) - 自托管组合与风险分析引擎，将强类型 Python（VaR、夏普、索提诺、蒙特卡洛）CLI 与本地 SQLite 账本及 Claude Code/Codex 技能结合（yfinance 免费可用，可选 SnapTrade 只读同步持仓）。
 - [brainbytes-dev/everything-claude-trading](https://github.com/brainbytes-dev/everything-claude-trading) - 面向 Claude Code 的完整交易系统，含 82 个技能、18 个 agent 与 20 个命令；组合类技能覆盖风险平价、Black-Litterman、马科维茨优化、再平衡与归因，风险类技能覆盖仓位管理、VaR、预期短缺、压力测试与回撤管理，回测类技能另含滚动前推与过拟合防范。
 - [CarloNicolini/autoresearch-skfolio](https://github.com/CarloNicolini/autoresearch-skfolio) - 基于 skfolio 的自主组合研究框架，探索 MeanRisk、HRP、RiskBudgeting 与 NCO，用 Deflated Sharpe 与组合净化交叉验证做样本外评估。
 - [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) - 量化战略资产配置库，支持 24+ 凸风险测度（CVaR、CDaR、EVaR）与嵌套聚类优化（HRP、HERC、HER2）。
@@ -338,6 +392,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [jackson-video-resources/markov-hedge-fund-method](https://github.com/jackson-video-resources/markov-hedge-fund-method) - 马尔可夫状态识别 skill，做组合风险开/关的动态切换。
 - [mitchellbernstein/openquant](https://github.com/mitchellbernstein/openquant) - 开源量化操作系统，带 MCP 服务与 Hermes/Claude Agent Skill，做 VaR 风险评估与信号生成（镜像于 `skills/portfolio-risk/openquant-trading/SKILL.md`）。
 - [nutdnuy/self-driving-portfolio-skill](https://github.com/nutdnuy/self-driving-portfolio-skill) - 治理型战略资产配置 Skill 集（8 个 `SKILL.md`），强制点时输入冻结、正定协方差修正、十种优化方法横评与审计追踪。
+- [NVIDIA-AI-Blueprints/portfolio-optimization](https://github.com/NVIDIA-AI-Blueprints/portfolio-optimization) - NVIDIA cuOpt GPU 加速投资组合优化蓝图，内置 AGENTS.md 与 SKILL.md 工作流，支持 Mean-CVaR、SOCP 方差约束均值-方差优化、情景生成与回测（需 NVIDIA GPU/CUDA 环境，无需券商密钥）。
 - [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) - 生产级组合优化，实现均值-方差有效前沿、Black-Litterman 配置与分层风险平价（HRP）。
 - [ruujOnChain/HedgeFund-Skills](https://github.com/ruujOnChain/HedgeFund-Skills) - 六个 agent 技能复刻专业量化方法，每个技能都配可计算的 Python 脚本：欧拉因子风险分解、市场模型事件研究与 CAR、波动率目标下的分数凯利仓位、隐马尔可夫状态识别、概率夏普与紧缩夏普检验、财报隐含波动幅度分析。
 - [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) - 开源股票 MCP 服务，除分析工具外提供 ATR 风险调整仓位、相关性矩阵、风险仪表盘与 Walk-forward 回测。
@@ -356,14 +411,17 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [MangroveTechnologies/mangrove-agent](https://github.com/MangroveTechnologies/mangrove-agent) - 交易 agent 的护栏层：本地 MCP 服务与 Claude Code 插件在每笔订单上强制熔断、按风险定仓位、自动生成止损止盈，并以本地 SQLite 留存审计追踪，覆盖 Kraken、Robinhood 与 1inch DEX 场所（需 Mangrove 开发者 API Key，注册免费，或经 x402 按次以 USDC 付费）。
 - [marketcalls/vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) - 模块化 agent 编程 skill 套件，脚手架化 VectorBT 策略开发、超参调优与 tearsheet 评估（镜像于 `skills/backtesting-audit/vectorbt-backtest/SKILL.md` 与 `skills/backtesting-audit/vectorbt-optimize/SKILL.md`）。
 - [ml4t/skills](https://github.com/ml4t/skills) - 《机器学习算法交易》的 skill，强制无泄露特征工程、purged 交叉验证边界与严格回测审计。
+- [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) - 面向 AI 交易代理的决策审计账本、MCP 服务与交易前风控刹车层，支持策略校验、历史结果加权召回并在指令发往券商前拦截违规订单（本地服务免费免密钥）。
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) - 生产级 Rust 原生算法交易引擎，确定性事件驱动回测，仓内自带 `AGENTS.md` 与 `CLAUDE.md` 操作规则。
 - [pineforge-4pass/pineforge-backtest-mcp](https://github.com/pineforge-4pass/pineforge-backtest-mcp) - 本地 MCP 服务，把 PineScript v6 转译为 C++ 做确定性离线回测，支持参数网格扫描与 TradingView 逐笔对齐校验。
 - [PyneSys/pynecore](https://github.com/PyneSys/pynecore) - Pine 兼容的 Python 运行时与 AST 转译器，在原生 Python 跑 TradingView 指标与策略，支持离线回测与逐 bar 验证。
 - [QuantConnect/Lean](https://github.com/QuantConnect/Lean) - 机构级算法交易与回测引擎（Python/C#），多资产建模、tick 粒度，支持 LEAN CLI 的 agent 合成。
+- [QuantJourneyOrg/quantjourney-bt](https://github.com/QuantJourneyOrg/quantjourney-bt) - Python 原生组合回测引擎，内置 CLI 数据工具、置换检验以及 5 个 SKILL.md 工作流，用于策略编写、前视偏差与成本审查及报告分析（本地/yfinance 免费可用，可选 QJ_API_KEY）。
 - [quantskills/skill-backtest-overfit](https://github.com/quantskills/skill-backtest-overfit) - 回测过拟合统计门控 Skill，计算 DSR、PBO、多重检验夏普惩罚与 MinTRL，并输出 PASS/FAIL 结论。
 - [quantskills/skill-backtesting-bias-avoidance](https://github.com/quantskills/skill-backtesting-bias-avoidance) - 专用 `SKILL.md`，审计回测的前视偏差、幸存者偏差、CSCV 过拟合概率（PBO）与去通胀夏普（DSR）（镜像于 `skills/backtesting-audit/backtesting-bias-avoidance/SKILL.md`）。
 - [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) - 组合分析库，计算 Sharpe、Sortino、Calmar、VaR，生成可交互 HTML tearsheet，供 agent 回测评估。
 - [saksham10arora-dotcom/quant-skills](https://github.com/saksham10arora-dotcom/quant-skills) - 专用 skill：回测代码审查、前视偏差审计、统计检验选择与论文复现，支持 Claude Code / OpenCode / Codex（镜像于 `skills/backtesting-audit/backtest-review/SKILL.md`、`skills/backtesting-audit/data-quality-audit/SKILL.md`、`skills/backtesting-audit/paper-repro/SKILL.md`、`skills/backtesting-audit/stats-test-picker/SKILL.md`）。
+- [Sixian-Li/plain-backtest](https://github.com/Sixian-Li/plain-backtest) - Agent 驱动的策略回测框架，结合 PyBroker 执行、独立账本核对、数据快照门控与三个 SKILL.md 工作流，实现可复现的量化研究（免费免密钥，内置离线数据集）。
 - [Stax-app/stax-skill](https://github.com/Stax-app/stax-skill) - Stax Labs 的 MCP 服务、CLI 与 `SKILL.md` 技能集，支持 Agent 按指定历史日期筛选股票，并通过 stdio 或 Streamable HTTP（`https://stax-mcp.staxvest.workers.dev/research`）运行含交易成本与最大回撤控制的规则组合回测（需 Stax API Key）。
 - [stefan-jansen/pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) - 持续维护的 pyfolio 风险分析框架，生成 tearsheet，覆盖收益归因与贝叶斯样本外绩效分析。
 - [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) - 持续维护的 Zipline 回测引擎现代 fork，agent-ready 的 Pipeline API，做截面因子仿真。
@@ -392,6 +450,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 *为量化 agent 提供 raw 计算与数据 API 的标准 MCP 服务。*
 
 ### 行情与基本面
+- [aahl/mcp-aktools](https://github.com/aahl/mcp-aktools) - 基于 AKShare 的只读 FastMCP 服务器，向 AI Agent 提供 A 股涨停板、龙虎榜、资金流向、加密货币行情、技术指标及财经资讯查询（免 API Key）。
 - [akfamily/aktools](https://github.com/akfamily/aktools) - AKShare 官方 HTTP API 与 MCP 服务，向 Claude、Cursor 等 AI 助手完整开放 A 股、国内期货、债券、指数与宏观经济数据的结构化工具接口。
 - [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) - 生产级 Yahoo Finance MCP 服务，暴露历史 OHLCV、期权链、基本面比率与公司行动。
 - [alphavantage/alpha_vantage_mcp](https://github.com/alphavantage/alpha_vantage_mcp) - Alpha Vantage 官方 MCP，提供行情、60+ 技术指标、基本面、外汇与加密数据，并附 `global-stock-analysis` 技能。
@@ -406,11 +465,13 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [eliasfire617/crypto-market-data-mcp](https://github.com/eliasfire617/crypto-market-data-mcp) - 覆盖 100+ 交易所的 CCXT 行情 MCP 服务，带未平仓与永续资金费率对比工具。
 - [EodHistoricalData/EODHD-MCP-Server](https://github.com/EodHistoricalData/EODHD-MCP-Server) - EOD Historical Data 官方 MCP 服务，通过 stdio、SSE 与 streamable-http 暴露 88 个工具，覆盖全球日线/盘中/美股逐笔行情、基本面、新闻情绪、筛选器、宏观、主权/信用风险与 OFAC 制裁名单（需要 EODHD API key）。
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) - 专用 MCP 服务，为 LLM 消费裁剪的 10-K/10-Q 财务报表与行情（需 Financial Datasets API key；付费）。
+- [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) - 主流 TypeScript Yahoo Finance 客户端库，现内置 CLI、MCP 服务（yahoo-finance-mcp）与 SKILL.md 技能，支持行情、历史 K 线、财务报表与期权链查询（免费免密钥；只读）。
 - [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) - FMP 的 MCP 服务，支持工具动态挂载，覆盖三大报表、财报电话会实录、13F 申报、内部人交易、SEC 申报与 DCF 模型。
 - [johnisanerd/alphaosint-mcp-servers](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/us-congress-trades) - 托管在 Apify 上的 MCP 服务（Streamable HTTP），查询美国众议院和参议院议员的 STOCK Act 股票交易披露：可按议员、股票代码或日期范围搜索，以 JSON 返回资产、金额区间、交易日期与申报日期；需 Apify OAuth 或 token，按结果计费（付费）。
 - [johnisanerd/Apify-Earnings-Call-Transcript-API](https://github.com/johnisanerd/Apify-Earnings-Call-Transcript-API) - 托管在 Apify 上的 MCP 工具（Streamable HTTP），获取美国上市公司财报电话会实录与 SEC 8-K 申报：可按股票代码（或 CIK）与日期范围查询，以 JSON 返回带姓名与职务的发言段落、分析师提问与管理层回答配对及财季，或 8-K 条目代码、新闻稿正文、业绩指引语句与情绪分数，并支持跨全部 8-K 申报的全文关键词搜索；仓库附 Python 与 MCP 配置示例；需 Apify OAuth 或 token，按记录计费（付费）。
 - [kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp) - 将 Dune Analytics 链上 SQL 查询（`run_query`、`get_latest_result`）接入 AI Agent 的 Python MCP 服务器，用于 DeFi、DEX 与链上指标分析（需 Dune Analytics `DUNE_API_KEY`；含免费与付费档位）。
 - [lazy-dinosaur/ccxt-mcp](https://github.com/lazy-dinosaur/ccxt-mcp) - 标准 MCP 服务，桥接 100+ 加密交易所的 CCXT，带交易后量化启发式。
+- [LLMQuant/data-mcp](https://github.com/LLMQuant/data-mcp) - LLMQuant Data 官方 MCP 服务，整合 5 万+ 量化百科与 1200+ 篇研究论文语义检索，以及美股 OHLCV、50+ FRED 宏观指标、SEC 10-K/10-Q 财报全文与 13F 机构持仓查询（需 LLMQUANT_API_KEY，注册即送免费额度）。
 - [LuxAlgo/luxalgo-mcp-server](https://github.com/LuxAlgo/luxalgo-mcp-server) - LuxAlgo 官方 MCP 服务器，支持通过本地 stdio（`npx -y @luxalgo/mcp`）或托管 OAuth 2.1 访问技术指标库、交易时段统计、自营交易模拟与交易日志工具（公开工具无需 API Key；个人数据需登录 LuxAlgo）。
 - [major7apps/tiingo-mcp](https://github.com/major7apps/tiingo-mcp) - Rust 编写的 Tiingo MCP，含工具、资源与量化提示模板，覆盖 EOD 价格、IEX 盘口报价、加密、外汇与新闻情绪。
 - [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) - Massive.com（原 Polygon.io）官方 MCP，提供美股、期权链、外汇与加密数据的 search/call/query 工具，内置 Black-Scholes 希腊字母与内存 SQL 分析。
@@ -443,12 +504,15 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [masdevid/mt5-quant](https://github.com/masdevid/mt5-quant) - 基于 Rust 开发的 MetaTrader 5 策略研发 MCP 服务器，可在 macOS/Linux（经 Wine）提供 89 个工具，支持 MQL5 EA 编译、回测、成交明细分析、参数优化与账户会话查询（需本地 MT5 终端与经纪商账号）。
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - OKX 官方 Agent Trade Kit，内置 MCP 服务器（`packages/mcp`）与 CLI，支持现货、永续合约、交割合约、期权与网格策略交易以及 19 个行情和技术指标工具（交易需配置本地 OKX API 密钥；公开行情免 Key）。
 - [psyb0t/mt5-httpapi](https://github.com/psyb0t/mt5-httpapi) - 基于 Docker 与 QEMU/KVM Windows 虚拟机运行原生便携版 MetaTrader 5 终端的方案，通过 REST 与 MCP 接口（`mcpunifier/`）提供 K 线拉取、账户查询与程序化下单（需 MT5 经纪商账号与 Bearer 令牌）。
+- [PublicDotCom/publicdotcom-mcp-server](https://github.com/PublicDotCom/publicdotcom-mcp-server) - Public.com 官方 Python MCP 服务，支持股票、期权与加密资产行情查询、持仓管理及下单，内置 PUBLIC_COM_READ_ONLY 只读开关与 MCP 确认门控（需 Public.com API 密钥；该券商无模拟盘模式，实盘需谨慎）。
 - [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) - QuantConnect 官方远程托管 MCP 服务，支持 Claude 等助手直接在云端创建项目、编译代码、启动全量回测与部署实盘算法。
 - [rcontesti/IB_MCP](https://github.com/rcontesti/IB_MCP) - 对接 Interactive Brokers 官方 Web API 的 MCP 服务，监控流动性、下机构级订单。
 - [ryanfrigo/kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) - 面向 Kalshi 预测市场的 Agent 工具箱（含 CLI、MCP 与 Claude Skill），具备交易前真实胜率测算、凯利公式仓位管理与严谨实盘执行日志。
 - [shuizhengqi1/futu-stock-mcp-server](https://github.com/shuizhengqi1/futu-stock-mcp-server) - 富途 OpenAPI 的 MCP 服务，提供港/美/A 股 Level-2 行情、K 线、持仓与下单，并自带 `SKILL.md`。
+- [tastytrade/tastytrade-mcp](https://github.com/tastytrade/tastytrade-mcp) - Tastytrade 官方 TypeScript MCP 服务，提供 84 个基于 REST 与 DXLink 的工具用于行情、期权链、账户余额及需 dry-run 单次确认令牌的下单流程（需 OAuth 凭据；默认连生产环境，可用 TASTYTRADE_ENV=sandbox 或 TASTYTRADE_READ_ONLY=1 保护）。
 - [verygoodplugins/robinhood-mcp](https://github.com/verygoodplugins/robinhood-mcp) - 基于 `robin_stocks` 的只读 Python MCP 服务器（`uvx robinhood-mcp`），用于查询 Robinhood 持仓、期权头寸与账户组合研究（需 Robinhood 账号登录与双重验证；不支持仅启用通行密钥的账号）。
 - [visusnet/coinbase-mcp-server](https://github.com/visusnet/coinbase-mcp-server) - 集成 Coinbase Advanced Trading API 的 MCP 服务与原生 Claude Skill（`coinbase-trading`），支持自主交易执行。
+- [webull-inc/webull-openapi-mcp](https://github.com/webull-inc/webull-openapi-mcp) - 微牛（Webull）官方 OpenAPI Python MCP 服务与 CLI，支持美港股与期权行情、账户查询、订单预览与下单，默认运行于 UAT 沙盒并支持只读工具集过滤（需 Webull App Key/Secret）。
 
 <p align="right"><a href="#top">⬆ 回到顶部</a></p>
 
@@ -468,6 +532,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [Liu-Ming-Yu/alpha-forge](https://github.com/Liu-Ming-Yu/alpha-forge) - 面向系统化交易的 Agentic AI 操作系统，整合 LLM 原生研究、表征学习、账户级组合编排与带熔断开关及持久化日志的 IBKR 故障关闭执行链路（券商执行链路需 Interactive Brokers 账户）。
 - [longsurf-ai/openchart](https://github.com/longsurf-ai/openchart) - 开源图表与交易桌面工作台：智能体在其中完成统计与技术分析、盯盘告警并开展自主研究，同时内置用于行情分析的 Tea 语言，提供 AGENTS.md 协作契约与自托管路径。
 - [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) - 微软研究院的自主研发多 agent 框架，对 Microsoft Qlib 自动做假设生成、因子实现与回测。
+- [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - 自托管 Go 与 Next.js 多市场 AI 交易终端，覆盖美股映射资产、大宗商品、外汇及 9 家交易所，内置 MCP 客户端/服务、本地密钥加密隔离与 Frontier 人工复核下单机制（需 LLM 与交易所 API 密钥）。
 - [OnePunchMonk/AgentQuant](https://github.com/OnePunchMonk/AgentQuant) - 具备失败记忆与类型化 Agent 工作流的量化策略研究 Harness，内置可审计实验记忆、显式评估门禁与零密钥确定性离线演示（可选 LLM 引导搜索需 Anthropic/Tavily API key）。
 - [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading) - 面向 LLM 交易 Agent 的开源实验平台与模拟交易沙箱，含多模型编排、模拟撮合与可追溯决策日志。
 - [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 开源 AI 交易操作系统与多 Agent 投研平台，整合 Python 策略生成、事件驱动回测及股票/加密/外汇实盘，支持多租户 SaaS 与用户结算。
@@ -475,6 +540,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [quantskills/agent-quantspace](https://github.com/quantskills/agent-quantspace) - 以 AI 编码工具为先的量化研究框架，其 skills/ 包在 Parquet/DuckDB 数据契约之上提供 ingest、store、compute、analyze、因子挖掘、策略、回测、ML、报告与实盘交易模块，并由项目级 SKILL.md 与 AGENTS.md 规则治理。
 - [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind) - 可 Docker 私有化部署的 AI 原生多市场量化平台，集成微软 Qlib、RD-Agent 因子演化、13 种机器学习/深度学习模型工场、通达信联动及微信/QQ/飞书 QuantBot 对话控制（可选填 QuantDB API key 用于在线数据同步）。
 - [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) - TradingAgents 针对中国 A 股深度特化的多 Agent 投研框架，基于 LangGraph 构建 7 位分析师的多空辩论决策机制，深度适配龙虎榜、游资动向与解禁数据。
+- [TauricResearch/Trading-R1](https://github.com/TauricResearch/Trading-R1) - Tauric Research 推出的金融研究终端与定时研报系统，提供 Agent 运行时、CLI 及模块化 SKILL.md 技能，涵盖 DCF 估值、个股深度研究、信用分析与归因分析（需 LLM 或 Tauric API 密钥；仅研究用途）。
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) - 基于 LangGraph 的机构交易桌多 agent 框架，专业 LLM 角色按结构化辩论与风控循环协作。
 - [terence-lim/quant-agents](https://github.com/terence-lim/quant-agents) - QRAFTI：面向量化研究团队的工具增强多智能体框架，整合面板数据研究工具箱、MCP 研究/编码/报告服务器、Pydantic-AI 因子智能体与 Streamlit 调用链查看器（arXiv:2604.18500）。
 - [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) - 基于群体智能（Swarm Intelligence）的企业级自主对冲基金架构，调度专用 LLM Agent 协同完成全市场分析、风险预算与自动化交易执行。
@@ -485,6 +551,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) - 面向 Claude Code 与 Codex 的价值投资研究技能合集，将巴菲特、芒格、段永平、李录的方法论固化为 22 个具名技能目录（财报点评、行业漏斗、论点跟踪、组合复盘、一级公司研究），并附带已发布的研究报告索引。
 - [YellowPancake/quant-autoresearch](https://github.com/YellowPancake/quant-autoresearch) - 面向量化策略研究的 autoresearch 式闭环：智能体提出策略修改，用固定数据划分的冻结评测器回测，保留或丢弃该次结果，并按预算记录每一次尝试；仓库内含可复现的宽基指数与沪深 300 研究。
 - [yiyan-yixing/quant-trading-skills](https://github.com/yiyan-yixing/quant-trading-skills) - 11 角色协作量化 agent 框架，20 个核心 skill、3 层记忆、对抗挑战协议。
+- [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - 支持美、港、A 股及日韩台澳多市场的 LLM 股票智能分析平台，内置只读 MCP 服务（src/mcp_server.py）、20 种策略问股工作流、SKILL.md 与决策仪表盘（需 LLM 密钥，内置免费行情源）。
 
 <p align="right"><a href="#top">⬆ 回到顶部</a></p>
 
@@ -512,6 +579,11 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [ulab-uiuc/live-trade-bench](https://github.com/ulab-uiuc/live-trade-bench) - 面向 LLM 交易 Agent 的前向测试环境，直接在股票与预测市场实时数据流上评估，结构上杜绝未来信息泄漏。
 - [vals-ai/finance-agent-v2](https://github.com/vals-ai/finance-agent-v2) - Vals AI 金融 Agent 基准评测 v2，评估大模型调用 SEC EDGAR 财报检索、Tavily 网页搜索、HTML 解析与多资产 OHLCV 行情工具完成复杂财务研究的能力（需要申请 Vals 平台 API key 以及 LLM 与 Tavily API key）。
 - [wquguru/nof0](https://github.com/wquguru/nof0) - 开源复刻 nof1 Alpha Arena：在 Hyperliquid 上运行的实时交易竞技场，为每个 LLM 或智能体分配 1 万美元本金并按实际盈亏排名，仓库包含 Go-Zero 后端、Next.js 控制台、MCP 数据层与 GitBook 文档。
+- [Yijia-Xiao/FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - 自主金融深度研究框架与 FinanceGym 评测基准，提供 CLI、Agent 运行时及可组合 SKILL.md 工作流，覆盖可溯源 DCF 估值、期权定价与个股深度分析（需 LLM 密钥；仅研究用途）。
+
+<p align="right"><a href="#top">⬆ 回到顶部</a></p>
+
+---
 
 ## 🧪 其他 Skill
 
@@ -560,6 +632,10 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 本仓自己的整理工作（`README.md`、`.github/`、`CONTRIBUTING.md`）按 [MIT License](LICENSE) 发布。
 
 [`skills/`](skills/) 下的文件从上游镜像而来，**保留原许可**（见 [NOTICE.md](NOTICE.md) 与各 `SKILL.md` 文件头的 `Imported from`）。部分镜像属 GPL-3.0 系——这些文件的二次分发遵循上游条款，不是 MIT。
+
+<p align="right"><a href="#top">⬆ 回到顶部</a></p>
+
+---
 
 ## Star 趋势
 
