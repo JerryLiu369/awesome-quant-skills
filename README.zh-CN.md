@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-325-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-326-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -25,7 +25,7 @@
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 136 |
-| ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 87 |
+| ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 88 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 18 |
@@ -364,6 +364,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [quantskills/skill-backtesting-bias-avoidance](https://github.com/quantskills/skill-backtesting-bias-avoidance) - 专用 `SKILL.md`，审计回测的前视偏差、幸存者偏差、CSCV 过拟合概率（PBO）与去通胀夏普（DSR）（镜像于 `skills/backtesting-audit/backtesting-bias-avoidance/SKILL.md`）。
 - [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) - 组合分析库，计算 Sharpe、Sortino、Calmar、VaR，生成可交互 HTML tearsheet，供 agent 回测评估。
 - [saksham10arora-dotcom/quant-skills](https://github.com/saksham10arora-dotcom/quant-skills) - 专用 skill：回测代码审查、前视偏差审计、统计检验选择与论文复现，支持 Claude Code / OpenCode / Codex（镜像于 `skills/backtesting-audit/backtest-review/SKILL.md`、`skills/backtesting-audit/data-quality-audit/SKILL.md`、`skills/backtesting-audit/paper-repro/SKILL.md`、`skills/backtesting-audit/stats-test-picker/SKILL.md`）。
+- [Stax-app/stax-skill](https://github.com/Stax-app/stax-skill) - Stax Labs 的 MCP 服务、CLI 与 `SKILL.md` 技能集，支持 Agent 按指定历史日期筛选股票，并通过 stdio 或 Streamable HTTP（`https://stax-mcp.staxvest.workers.dev/research`）运行含交易成本与最大回撤控制的规则组合回测（需 Stax API Key）。
 - [stefan-jansen/pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) - 持续维护的 pyfolio 风险分析框架，生成 tearsheet，覆盖收益归因与贝叶斯样本外绩效分析。
 - [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) - 持续维护的 Zipline 回测引擎现代 fork，agent-ready 的 Pipeline API，做截面因子仿真。
 - [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) - QuantConnect 的 FastMCP 服务，可让 Agent 建项目、编译代码、跑完整回测并查看图表、订单与洞察。
