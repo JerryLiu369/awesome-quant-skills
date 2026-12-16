@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-362-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-361-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 156 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 155 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 94 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 61 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 362 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 361 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -252,7 +252,6 @@ flowchart LR
 - [dprolabs/dpro-hyperliquid](https://github.com/dProLabs/dpro-hyperliquid) - 融合 Hyperliquid 现货/永续/HIP-3 交易与 dPro 链上分析的 Agent Skill（`SKILL.md`），支持清算热力图、持仓分布、账户状态与市场实时读取。
 - [edkdev/hyperliquid-mcp](https://github.com/edkdev/hyperliquid-mcp) - Hyperliquid 永续 DEX 的 Python MCP 服务，支持 EIP-712 签名、原子括号单（入场 + 止盈 + 止损）与资金费率流。
 - [emlai/defi-native-skill](https://github.com/emlai/defi-native-skill) - DeFi 资本市场 `SKILL.md`，为 AI Agent 注入收益拆解、Vault 与 Curator 尽调、借贷协议架构、稳定币/RWA 机制及 DefiLlama/Morpho 实时数据源路由能力。
-- [FeraTerra/quant-execution-skill](https://github.com/FeraTerra/quant-execution-skill) - 面向 Claude Code、Cursor、Codex、OpenCode 与 Windsurf 的 MIT 开源 `SKILL.md`，支持对 Hyperliquid 与 Polymarket 公开 0x 钱包进行手续费损耗与 60 秒逆向选择审计、基于实时 L2 深度穿透与跟随延迟评估巨鲸跟单净收益，并通过 `feraterra` CLI 或远程 MCP 运行本地 C++23 L3 FIFO 撮合回测与模拟（核心审计与本地回测免注册免 API Key；完整榜单前排解锁与 Webhook 告警可选按次 x402 或付费通行证）。
 - [galleonlabs/crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) - 模块化 DeFi 技能合集，含 17 个技能包共 85 个 `SKILL.md` 标准流程，覆盖 Aave/Morpho 借贷风险检查、DEX 兑换比价、Vault 退出及 x402 支付流程。
 - [gate/gate-skills](https://github.com/gate/gate-skills) - Gate.io 官方 Skill 市场与 Gate CEX Skill 2.0，包含 6 个核心 Skill、376 条 CLI 命令路径（交易、理财、资产、子账户、返佣、机器人）及 Gate Pay x402 MCP 集成（私有查询与交易需 Gate CLI 及 Gate API 凭据）。
 - [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) - GMGN 官方 OpenAPI 技能包，19 个 `SKILL.md`，覆盖聪明钱追踪、钱包盈亏、代币安全审计及 Solana/Base/以太坊上的 Swap 与条件单。
@@ -281,8 +280,8 @@ flowchart LR
 - [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) - 连接 AI agent 与 Solana 协议的基础开源工具包，60+ action（Jupiter、Raydium、Orca、Meteora、Drift）。
 - [sendaifun/solana-mcp](https://github.com/sendaifun/solana-mcp) - SendAI 官方基于 `solana-agent-kit` 构建的 Solana 链上 MCP 服务器，向 Claude 等客户端暴露代币查询、DEX 兑换、借贷及钱包交互工具（链上签名交易需配置 Solana RPC 与钱包私钥）。
 - [Senpi-ai/senpi-skills](https://github.com/Senpi-ai/senpi-skills) - 面向 Hyperliquid 永续的开源技能库，15 个 `SKILL.md`，覆盖市场脉搏、聪明钱流向、资金费率、仓位管理与风控护栏。
-- [sieblyio/agent-skills](https://github.com/sieblyio/agent-skills) - MIT 开源 `SKILL.md` 技能，面向 Claude Code、Codex、Cursor 与 OpenClaw，指导 Agent 使用开源 Siebly SDK（覆盖 Binance、OKX、Bitget、Gate、KuCoin、Kraken、Coinbase、Hyperliquid）编写 REST、WebSocket 行情流与 WebSocket API 的 JavaScript/TypeScript 集成代码（文档：https://sieblyio.github.io/docs/）。
-- [signalcheckerhq/mcp-server](https://github.com/signalcheckerhq/mcp-server) - 远程 MCP 服务器（流式 HTTP：https://signalcheckerhq.org/mcp），基于 Coinbase 真实小时价格提供 5 个只读工具：按手续费回放加密交易信号、强平价格、仓位大小、近约 1,000 个小时入场中哪些杠杆存活，以及 12 个币种的每日杠杆上限（无需 API 密钥）。
+- [sieblyio/agent-skills](https://github.com/sieblyio/agent-skills) - MIT 开源 `SKILL.md` 技能，面向 Claude Code、Codex、Cursor 与 OpenClaw，指导 Agent 使用开源 Siebly SDK（覆盖 Binance、OKX、Bitget、Gate、KuCoin、Kraken、Coinbase、Hyperliquid）编写 REST、WebSocket 行情流与 WebSocket API 的 JavaScript/TypeScript 集成代码（文档：`https://sieblyio.github.io/docs/`）。
+- [signalcheckerhq/mcp-server](https://github.com/signalcheckerhq/mcp-server) - 远程 MCP 服务器（流式 HTTP：`https://signalcheckerhq.org/mcp`），基于 Coinbase 真实小时价格提供 5 个只读工具：按手续费回放加密交易信号、强平价格、仓位大小、近约 1,000 个小时入场中哪些杠杆存活，以及 12 个币种的每日杠杆上限（无需 API 密钥）。
 - [smartcontractkit/chainlink-agent-skills](https://github.com/smartcontractkit/chainlink-agent-skills) - Chainlink 官方 `agentskills.io` 规范 Skill 集，覆盖 CRE 工作流、CCIP 跨链协议、多链 Data Feeds、Data Streams、代币化基金 ACE 合规及节点运维诊断。
 - [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) - Solana 基金会官方开发 Agent Skill（`SKILL.md`），涵盖 `@solana/kit`、Anchor、Pinocchio、Codama IDL 生成及 Surfpool/LiteSVM 测试等现代 Solana 开发工作流。
 - [SpartanLabsXyz/simmer-sdk](https://github.com/SpartanLabsXyz/simmer-sdk) - 面向 Agent 的预测市场套件：37 个 `SKILL.md`、内置 `simmer-mcp` 服务与 Python SDK，可在 Polymarket、Kalshi 与 Hyperliquid 上做模拟交易。

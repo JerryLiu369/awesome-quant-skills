@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 362,
+    "total_entries": 361,
     "mirrored_skills": 45,
     "sections": {
-      "🌐 Vertical Market Stacks": 156,
+      "🌐 Vertical Market Stacks": 155,
       "⚙ Universal Quant Pipeline": 94,
       "🔌 Quant MCP Servers": 61,
       "🏗 Skill-Native Quant Frameworks": 31,
@@ -14,7 +14,7 @@
     },
     "subsections": {
       "🌐 Vertical Market Stacks > China A-Shares & Domestic Futures": 58,
-      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 70,
+      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 69,
       "🌐 Vertical Market Stacks > US & Global Equities": 28,
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
@@ -1489,25 +1489,6 @@
       "archived": false
     },
     {
-      "id": "feraterra/quant-execution-skill",
-      "repo": "FeraTerra/quant-execution-skill",
-      "url": "https://github.com/FeraTerra/quant-execution-skill",
-      "section": "🌐 Vertical Market Stacks",
-      "subsection": "Crypto & Web3 Markets",
-      "description_en": "Portable MIT `SKILL.md` for Claude Code, Cursor, Codex, OpenCode and Windsurf that audits public 0x Hyperliquid and Polymarket wallets for fee drag and 60s adverse selection, ranks copyable whales after L2 book-walk slippage and reaction lag, and runs local C++23 L3 FIFO paper/backtest simulations via `feraterra` CLI or hosted MCP (core audits and local simulations free without signup or API key; optional paid pass or x402 for unmasked top leaderboard ranks and webhook alerts).",
-      "description_zh": "面向 Claude Code、Cursor、Codex、OpenCode 与 Windsurf 的 MIT 开源 `SKILL.md`，支持对 Hyperliquid 与 Polymarket 公开 0x 钱包进行手续费损耗与 60 秒逆向选择审计、基于实时 L2 深度穿透与跟随延迟评估巨鲸跟单净收益，并通过 `feraterra` CLI 或远程 MCP 运行本地 C++23 L3 FIFO 撮合回测与模拟（核心审计与本地回测免注册免 API Key；完整榜单前排解锁与 Webhook 告警可选按次 x402 或付费通行证）。",
-      "types": [
-        "skill",
-        "mcp",
-        "cli",
-        "benchmark"
-      ],
-      "auth_hint": "keyless",
-      "mirrored_path": null,
-      "mirrored_paths": [],
-      "archived": false
-    },
-    {
       "id": "galleonlabs/crypto-defi-skills",
       "repo": "galleonlabs/crypto-defi-skills",
       "url": "https://github.com/galleonlabs/crypto-defi-skills",
@@ -1980,7 +1961,7 @@
       "section": "🌐 Vertical Market Stacks",
       "subsection": "Crypto & Web3 Markets",
       "description_en": "MIT `SKILL.md` for Claude Code, Codex, Cursor and OpenClaw that guides agents writing JavaScript/TypeScript integrations with the open-source Siebly SDKs (Binance, OKX, Bitget, Gate, KuCoin, Kraken, Coinbase, Hyperliquid) for REST, WebSocket streams and WebSocket API requests. Docs: https://sieblyio.github.io/docs/",
-      "description_zh": "MIT 开源 `SKILL.md` 技能，面向 Claude Code、Codex、Cursor 与 OpenClaw，指导 Agent 使用开源 Siebly SDK（覆盖 Binance、OKX、Bitget、Gate、KuCoin、Kraken、Coinbase、Hyperliquid）编写 REST、WebSocket 行情流与 WebSocket API 的 JavaScript/TypeScript 集成代码（文档：https://sieblyio.github.io/docs/）。",
+      "description_zh": "MIT 开源 `SKILL.md` 技能，面向 Claude Code、Codex、Cursor 与 OpenClaw，指导 Agent 使用开源 Siebly SDK（覆盖 Binance、OKX、Bitget、Gate、KuCoin、Kraken、Coinbase、Hyperliquid）编写 REST、WebSocket 行情流与 WebSocket API 的 JavaScript/TypeScript 集成代码（文档：`https://sieblyio.github.io/docs/`）。",
       "types": [
         "skill"
       ],
@@ -1996,7 +1977,7 @@
       "section": "🌐 Vertical Market Stacks",
       "subsection": "Crypto & Web3 Markets",
       "description_en": "Remote MCP server (streamable HTTP at https://signalcheckerhq.org/mcp) with 5 read-only tools on real Coinbase hourly prices: replay a crypto signal call after fees, liquidation price, position size, which leverage survived the last ~1,000 hourly entries, and a daily Leverage Ceiling for 12 coins (no API key).",
-      "description_zh": "远程 MCP 服务器（流式 HTTP：https://signalcheckerhq.org/mcp），基于 Coinbase 真实小时价格提供 5 个只读工具：按手续费回放加密交易信号、强平价格、仓位大小、近约 1,000 个小时入场中哪些杠杆存活，以及 12 个币种的每日杠杆上限（无需 API 密钥）。",
+      "description_zh": "远程 MCP 服务器（流式 HTTP：`https://signalcheckerhq.org/mcp`），基于 Coinbase 真实小时价格提供 5 个只读工具：按手续费回放加密交易信号、强平价格、仓位大小、近约 1,000 个小时入场中哪些杠杆存活，以及 12 个币种的每日杠杆上限（无需 API 密钥）。",
       "types": [
         "mcp"
       ],

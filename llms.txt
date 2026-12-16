@@ -1,6 +1,6 @@
 # Awesome Quant Skills
 
-> Curated directory of 362 agent skills, quant MCP servers, CLI toolkits, frameworks,
+> Curated directory of 361 agent skills, quant MCP servers, CLI toolkits, frameworks,
 > and evaluation benchmarks for quantitative finance, systematic research, and algorithmic trading.
 > Research & educational use only — default to paper trading and human approval (see [SECURITY.md](SECURITY.md)).
 
@@ -18,7 +18,7 @@
     - `types`: subset of `["skill", "mcp", "cli", "framework", "benchmark"]`
     - `auth_hint`: `"keyless" | "api_key" | "paid" | "broker_account" | "unspecified"`
   - `mirrored_skills[]`: `{install_id, frontmatter_name, category, path, upstream_url, license, standalone, companion_refs, description}`
-- **Compact single-file full dump**: Read [`llms-full.txt`](llms-full.txt) (all 362 entries + 45 mirrored skills in ~70 KB plain Markdown).
+- **Compact single-file full dump**: Read [`llms-full.txt`](llms-full.txt) (all 361 entries + 45 mirrored skills in ~70 KB plain Markdown).
 - **Regenerate & verify artifacts**: `python3 scripts/build_catalog.py` (`--check` fails if stale) and `python3 scripts/validate.py`.
 
 ## Installing Mirrored Skills (45 Local Mirrors)

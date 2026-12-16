@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-362-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-361-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 156 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 155 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 94 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 61 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 362 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 361 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -252,7 +252,6 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [dprolabs/dpro-hyperliquid](https://github.com/dProLabs/dpro-hyperliquid) - Agent skill (`SKILL.md`) for Hyperliquid spot, perp, and HIP-3 trading alongside dPro read-only on-chain analytics, liquidation heatmaps, holder distributions, and market/account monitoring.
 - [edkdev/hyperliquid-mcp](https://github.com/edkdev/hyperliquid-mcp) - Python MCP server for Hyperliquid perpetual DEX with EIP-712 order signing, atomic bracket orders (entry + TP + SL), and funding rate streams.
 - [emlai/defi-native-skill](https://github.com/emlai/defi-native-skill) - DeFi capital-markets `SKILL.md` teaching AI agents yield decomposition, vault/curator due diligence, lending architectures, stablecoin/RWA mechanics, and live DefiLlama/Morpho data sourcing.
-- [FeraTerra/quant-execution-skill](https://github.com/FeraTerra/quant-execution-skill) - Portable MIT `SKILL.md` for Claude Code, Cursor, Codex, OpenCode and Windsurf that audits public 0x Hyperliquid and Polymarket wallets for fee drag and 60s adverse selection, ranks copyable whales after L2 book-walk slippage and reaction lag, and runs local C++23 L3 FIFO paper/backtest simulations via `feraterra` CLI or hosted MCP (core audits and local simulations free without signup or API key; optional paid pass or x402 for unmasked top leaderboard ranks and webhook alerts).
 - [galleonlabs/crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) - Modular DeFi skill collection with 85 `SKILL.md` procedures across 17 packs for inspecting Aave/Morpho lending risk, comparing DEX swap quotes, checking vault exits, and x402 payment flows.
 - [gate/gate-skills](https://github.com/gate/gate-skills) - Official Gate.io skills marketplace and Gate CEX Skill 2.0 bundling 6 source skills across 376 CLI command paths (trade, earn, assets, subaccounts, affiliate, bots) plus Gate Pay x402 MCP (needs Gate CLI and Gate API credentials for private/trade actions).
 - [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) - Official GMGN OpenAPI skills pack with 19 `SKILL.md` files for smart-money tracking, wallet PnL, token security audits and swap or conditional-order execution on Solana, Base and Ethereum.
