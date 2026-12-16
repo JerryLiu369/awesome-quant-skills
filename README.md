@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-324-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-325-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 135 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 136 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 87 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 55 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 28 |
@@ -205,6 +205,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [darknavysecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) - Web3 security `SKILL.md` suite for Claude Code and Codex covering Solidity contract auditing, Go/Rust/C++ blockchain client auditing, and on-chain exploit transaction tracing.
 - [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) - Official agent skills (`yield-strategies`, `defi-data`, `flows-and-events`, mirrored at `skills/crypto-web3/defillama-yields/SKILL.md`, `skills/crypto-web3/defillama-data/SKILL.md`, and `skills/crypto-web3/defillama-flows/SKILL.md`) connecting agents to DefiLlama for protocol TVL, DEX volumes, yields, and token unlocks.
 - [dex-original/okx-agent-trade-kit](https://github.com/dex-original/okx-agent-trade-kit) - AI agent trading kit and MCP server (`okx-trade-mcp`) providing 145 tools across 11 modules for spot and derivatives algorithmic order execution.
+- [DexTradingApp/dextrading-skills](https://github.com/DexTradingApp/dextrading-skills) - Agent skills (Claude and Cursor plugin, MIT) for researching on-chain traders to copy on Solana, BNB Chain and Base, Hyperliquid and Aster futures copy groups, and Solana narratives through DexTrading's free read-only MCP server and public pages; never places trades (no API key needed).
 - [dprolabs/dpro-hyperliquid](https://github.com/dProLabs/dpro-hyperliquid) - Agent skill (`SKILL.md`) for Hyperliquid spot, perp, and HIP-3 trading alongside dPro read-only on-chain analytics, liquidation heatmaps, holder distributions, and market/account monitoring.
 - [edkdev/hyperliquid-mcp](https://github.com/edkdev/hyperliquid-mcp) - Python MCP server for Hyperliquid perpetual DEX with EIP-712 order signing, atomic bracket orders (entry + TP + SL), and funding rate streams.
 - [emlai/defi-native-skill](https://github.com/emlai/defi-native-skill) - DeFi capital-markets `SKILL.md` teaching AI agents yield decomposition, vault/curator due diligence, lending architectures, stablecoin/RWA mechanics, and live DefiLlama/Morpho data sourcing.

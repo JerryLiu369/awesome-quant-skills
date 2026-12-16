@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-324-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-325-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 135 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 136 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 87 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 55 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 28 |
@@ -205,6 +205,7 @@ cp -r skills/china-markets/ctp-api ~/.claude/skills/
 - [darknavysecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) - 面向 Claude Code 与 Codex 的 Web3 安全 `SKILL.md` 技能套件，涵盖 Solidity 合约审计、Go/Rust/C++ 链客户端审计及链上攻击交易溯源分析。
 - [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) - 官方 agent skill（`yield-strategies`、`defi-data`、`flows-and-events`，镜像于 `skills/crypto-web3/defillama-yields/SKILL.md`、`skills/crypto-web3/defillama-data/SKILL.md`、`skills/crypto-web3/defillama-flows/SKILL.md`），连接 DefiLlama 查协议 TVL、DEX 量、收益与代币解锁。
 - [dex-original/okx-agent-trade-kit](https://github.com/dex-original/okx-agent-trade-kit) - AI agent 交易套件与 MCP 服务（`okx-trade-mcp`），11 个模块 145 个工具，覆盖现货与衍生品算法下单。
+- [DexTradingApp/dextrading-skills](https://github.com/DexTradingApp/dextrading-skills) - Agent Skills（Claude 与 Cursor 插件，MIT）：通过 DexTrading 免费只读 MCP 服务器与公开页面研究 Solana、BNB Chain、Base 上值得跟单的链上交易者、Hyperliquid 与 Aster 合约跟单组合以及 Solana 叙事；从不下单（无需 API Key）。
 - [dprolabs/dpro-hyperliquid](https://github.com/dProLabs/dpro-hyperliquid) - 融合 Hyperliquid 现货/永续/HIP-3 交易与 dPro 链上分析的 Agent Skill（`SKILL.md`），支持清算热力图、持仓分布、账户状态与市场实时读取。
 - [edkdev/hyperliquid-mcp](https://github.com/edkdev/hyperliquid-mcp) - Hyperliquid 永续 DEX 的 Python MCP 服务，支持 EIP-712 签名、原子括号单（入场 + 止盈 + 止损）与资金费率流。
 - [emlai/defi-native-skill](https://github.com/emlai/defi-native-skill) - DeFi 资本市场 `SKILL.md`，为 AI Agent 注入收益拆解、Vault 与 Curator 尽调、借贷协议架构、稳定币/RWA 机制及 DefiLlama/Morpho 实时数据源路由能力。
