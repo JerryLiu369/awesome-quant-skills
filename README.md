@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-361-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-362-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -25,7 +25,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 | Section | What you will find | Entries |
 |:--|:--|--:|
 | 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 155 |
-| ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 94 |
+| ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 95 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 61 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
 | 📊 [Agent Evaluation & Benchmarks](#-agent-evaluation--benchmarks) | Benchmarks and evals for finance agents | 19 |
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 361 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 362 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -425,6 +425,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [stefan-jansen/pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) - Maintained pyfolio risk analytics framework generating tearsheets covering return attribution and Bayesian out-of-sample performance analysis.
 - [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) - Maintained modern fork of Zipline backtesting engine delivering agent-ready Pipeline APIs for cross-sectional factor simulations.
 - [taylorwilsdon/quantconnect-mcp](https://github.com/taylorwilsdon/quantconnect-mcp) - FastMCP server for QuantConnect letting agents create projects, compile code, run full backtests and inspect charts, orders and insights.
+- [ztxtech/aion](https://github.com/ztxtech/aion) - Time-series research harness and standalone forecast-audit skill that matches forecast origins, checks temporal leakage and compares paired errors on shared samples; full project runs use Node.js 20+, Magpie and Orca, and the audit skill needs no setup.
 
 ### 5. Execution & Order Routing
 *Order execution algorithms (TWAP/VWAP), slippage management, and broker integration.*
