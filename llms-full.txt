@@ -1,4 +1,4 @@
-# Awesome Quant Skills — Full Compact Index (361 entries, 45 mirrored skills)
+# Awesome Quant Skills — Full Compact Index (362 entries, 45 mirrored skills)
 
 > Repo: https://github.com/JerryLiu369/awesome-quant-skills
 > Research & educational use only — default to paper trading and human approval (SECURITY.md).
@@ -62,7 +62,7 @@ llmquant-macro | llmquant-macro | global-equities | companion-refs | Upstream li
 llmquant-risk | llmquant-risk | portfolio-risk | companion-refs | Upstream license | skills/portfolio-risk/llmquant-risk/SKILL.md
 openquant-trading | openquant-trading | portfolio-risk | standalone | Upstream license | skills/portfolio-risk/openquant-trading/SKILL.md
 
-## Directory Entries (361)
+## Directory Entries (362)
 
 Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 
@@ -321,6 +321,7 @@ Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 - stefan-jansen/pyfolio-reloaded | [framework] | [unspecified] | https://github.com/stefan-jansen/pyfolio-reloaded | Maintained pyfolio risk analytics framework generating…
 - stefan-jansen/zipline-reloaded | [framework] | [unspecified] | https://github.com/stefan-jansen/zipline-reloaded | Maintained modern fork of Zipline backtesting engine delivering…
 - taylorwilsdon/quantconnect-mcp | [mcp] | [unspecified] | https://github.com/taylorwilsdon/quantconnect-mcp | FastMCP server for QuantConnect letting agents create projects…
+- ztxtech/aion | [skill] | [unspecified] | https://github.com/ztxtech/aion | Time-series research harness and standalone forecast-audit…
 
 #### 5. Execution & Order Routing
 - anbotolabs/anboto-agent-kit | [skill,mcp] | [unspecified] | https://github.com/anbotolabs/anboto-agent-kit | Institutional execution desk toolkit and MCP (`@anboto/mcp`)…

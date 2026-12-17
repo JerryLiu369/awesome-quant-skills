@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 361,
+    "total_entries": 362,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 155,
-      "⚙ Universal Quant Pipeline": 94,
+      "⚙ Universal Quant Pipeline": 95,
       "🔌 Quant MCP Servers": 61,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
@@ -19,7 +19,7 @@
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
-      "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 26,
+      "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 27,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
       "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 34,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
@@ -3988,6 +3988,22 @@
       "description_zh": "QuantConnect 的 FastMCP 服务，可让 Agent 建项目、编译代码、跑完整回测并查看图表、订单与洞察。",
       "types": [
         "mcp"
+      ],
+      "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "ztxtech/aion",
+      "repo": "ztxtech/aion",
+      "url": "https://github.com/ztxtech/aion",
+      "section": "⚙ Universal Quant Pipeline",
+      "subsection": "4. Backtesting & Safety Auditing",
+      "description_en": "Time-series research harness and standalone forecast-audit skill that matches forecast origins, checks temporal leakage and compares paired errors on shared samples; full project runs use Node.js 20+, Magpie and Orca, and the audit skill needs no setup.",
+      "description_zh": "时间序列研究框架与独立的预测审计 skill，用于在共同预测起点上检查时间泄漏、评分掩码并比较配对误差；完整项目运行需要 Node.js 20+、Magpie 与 Orca，审计 skill 无需额外配置。",
+      "types": [
+        "skill"
       ],
       "auth_hint": "unspecified",
       "mirrored_path": null,
