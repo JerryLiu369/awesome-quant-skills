@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 362,
+    "total_entries": 363,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 155,
       "⚙ Universal Quant Pipeline": 95,
-      "🔌 Quant MCP Servers": 61,
+      "🔌 Quant MCP Servers": 62,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 27,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 34,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 35,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4531,6 +4531,22 @@
         "mcp"
       ],
       "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "lijiumixin/unhidea-research-mcp",
+      "repo": "lijiumixin/unhidea-research-mcp",
+      "url": "https://github.com/lijiumixin/unhidea-research-mcp",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "Strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) exposing 11 tools and 8 workflow prompts across institutional equity research commentary, multi-bank briefings, macro/earnings calendars, U.S. Congress trades, SPX options stress, and Fed Hawk-Dove indicators for Claude, Codex, and Cursor (requires an Unhidea membership via OAuth 2.0 + PKCE or Bearer key).",
+      "description_zh": "严格只读的远程 Streamable HTTP MCP v2.0 服务器（`https://mcp.unhidea.com/mcp`），提供 11 个工具与 8 个内置工作流提示，覆盖机构投研评论、多行每日/周报、宏观与财报日历、美国国会交易披露、SPX 期权风险与美联储鹰鸽指数，支持 Claude、Codex 与 Cursor（需通过 OAuth 2.0 + PKCE 或 Bearer 密钥绑定 Unhidea 会员权限）。",
+      "types": [
+        "mcp"
+      ],
+      "auth_hint": "api_key",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false
