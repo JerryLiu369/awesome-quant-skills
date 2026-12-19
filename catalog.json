@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 362,
+    "total_entries": 363,
     "mirrored_skills": 45,
     "sections": {
-      "🌐 Vertical Market Stacks": 155,
+      "🌐 Vertical Market Stacks": 156,
       "⚙ Universal Quant Pipeline": 95,
       "🔌 Quant MCP Servers": 61,
       "🏗 Skill-Native Quant Frameworks": 31,
@@ -15,7 +15,7 @@
     "subsections": {
       "🌐 Vertical Market Stacks > China A-Shares & Domestic Futures": 58,
       "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 69,
-      "🌐 Vertical Market Stacks > US & Global Equities": 28,
+      "🌐 Vertical Market Stacks > US & Global Equities": 29,
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
@@ -2589,6 +2589,23 @@
         "skill"
       ],
       "auth_hint": "api_key",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "valuedge-app/investment-research-desk",
+      "repo": "valuedge-app/investment-research-desk",
+      "url": "https://github.com/valuedge-app/investment-research-desk",
+      "section": "🌐 Vertical Market Stacks",
+      "subsection": "US & Global Equities",
+      "description_en": "114 equity research `SKILL.md` workflows and Markdown worksheets (one-page memos, implied EPS growth hurdles, ETF overlap bounds, financial forensics, and backtest audits) plus 16 optional ValuEdge Streamable HTTP MCP endpoints for Cursor and Grok Build; research-only with no order execution (offline worksheets need no key; hosted MCP connectors offer a free tier with paid plans for higher limits).",
+      "description_zh": "114 个美股与权益投研 `SKILL.md` 工作流及 Markdown 工作表（一页纸备忘录、隐含 EPS 增速测算、ETF 重叠穿透、财务取证与回测审计），附 16 个可选的 ValuEdge Streamable HTTP MCP 端点，支持 Cursor 与 Grok Build；仅限研究、不执行交易（本地工作表无需密钥；托管 MCP 含免费额度，高阶能力与更大额度需付费套餐）。",
+      "types": [
+        "skill",
+        "mcp"
+      ],
+      "auth_hint": "paid",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false

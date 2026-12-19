@@ -1,4 +1,4 @@
-# Awesome Quant Skills — Full Compact Index (362 entries, 45 mirrored skills)
+# Awesome Quant Skills — Full Compact Index (363 entries, 45 mirrored skills)
 
 > Repo: https://github.com/JerryLiu369/awesome-quant-skills
 > Research & educational use only — default to paper trading and human approval (SECURITY.md).
@@ -62,7 +62,7 @@ llmquant-macro | llmquant-macro | global-equities | companion-refs | Upstream li
 llmquant-risk | llmquant-risk | portfolio-risk | companion-refs | Upstream license | skills/portfolio-risk/llmquant-risk/SKILL.md
 openquant-trading | openquant-trading | portfolio-risk | standalone | Upstream license | skills/portfolio-risk/openquant-trading/SKILL.md
 
-## Directory Entries (362)
+## Directory Entries (363)
 
 Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 
@@ -226,6 +226,7 @@ Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 - staskh/trading_skills | [skill,mcp] | [broker_account] | https://github.com/staskh/trading_skills | Claude skills and 23-tool MCP server for US equity and options…
 - stocktwits/stocktwits-mcp | [mcp] | [keyless] | https://github.com/stocktwits/stocktwits-mcp | Official StockTwits MCP server exposing zero-auth tools to…
 - trading212-labs/agent-skills | [skill] | [api_key] | https://github.com/trading212-labs/agent-skills | Official Trading 212 Agent Skill for Claude Code and OpenClaw…
+- valuedge-app/investment-research-desk | [skill,mcp] | [paid] | https://github.com/valuedge-app/investment-research-desk | 114 equity research `SKILL.md` workflows and Markdown…
 - yennanliu/InvestSkill | [skill,cli,framework] | [keyless] | https://github.com/yennanliu/InvestSkill | Zero-runtime collection of 34 structured US equity investment…
 - zen-tradings/retail-skills-us | [skill] | [unspecified] | https://github.com/zen-tradings/retail-skills-us | Skills tailored for US equity rule enforcement, tax-loss…
 

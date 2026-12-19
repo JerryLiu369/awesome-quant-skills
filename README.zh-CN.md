@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-362-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-363-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 155 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 156 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 95 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 61 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 362 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 363 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -320,6 +320,7 @@ flowchart LR
 - [staskh/trading_skills](https://github.com/staskh/trading_skills) - 面向美股与期权交易者的 Claude Skill 与 23 工具 MCP 服务，覆盖多头/PMCC 扫描、期权希腊字母、财报风险、PDF 研报生成及盈透证券（IBKR）展期与持仓管理（可选 TWS 或 IB Gateway 接入盈透证券持仓管理功能）。
 - [stocktwits/stocktwits-mcp](https://github.com/stocktwits/stocktwits-mcp) - 官方 StockTwits MCP 服务，免 auth 推送散户情绪分、热门 ticker 与社群热度动量。
 - [trading212-labs/agent-skills](https://github.com/trading212-labs/agent-skills) - Trading 212 官方 Agent 技能包，支持 Claude Code 与 OpenClaw 查询持仓、订单历史并执行模拟盘或实盘股票下单（需 Trading 212 API 凭据；设置 T212_ENV=demo 可启用模拟盘）。
+- [valuedge-app/investment-research-desk](https://github.com/valuedge-app/investment-research-desk) - 114 个美股与权益投研 `SKILL.md` 工作流及 Markdown 工作表（一页纸备忘录、隐含 EPS 增速测算、ETF 重叠穿透、财务取证与回测审计），附 16 个可选的 ValuEdge Streamable HTTP MCP 端点，支持 Cursor 与 Grok Build；仅限研究、不执行交易（本地工作表无需密钥；托管 MCP 含免费额度，高阶能力与更大额度需付费套餐）。
 - [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) - 零运行时依赖的 34 个美股投研结构化分析框架合集，适用于 Claude Code、Cursor、Gemini CLI、GitHub Copilot 与 ChatGPT（无需 API key 与付费订阅）。
 - [zen-tradings/retail-skills-us](https://github.com/zen-tradings/retail-skills-us) - 面向美股散户的 skill：规则执行、税损收割与零售算法配置。
 

@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-362-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-363-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 155 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 156 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 95 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 61 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 362 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 363 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -320,6 +320,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [staskh/trading_skills](https://github.com/staskh/trading_skills) - Claude skills and 23-tool MCP server for US equity and options traders covering bullish/PMCC scanners, option Greeks, earnings risk, PDF reports, and Interactive Brokers roll/portfolio management (optional TWS or IB Gateway for Interactive Brokers portfolio features).
 - [stocktwits/stocktwits-mcp](https://github.com/stocktwits/stocktwits-mcp) - Official StockTwits MCP server exposing zero-auth tools to stream retail investor sentiment scores, trending tickers, and social volume momentum.
 - [trading212-labs/agent-skills](https://github.com/trading212-labs/agent-skills) - Official Trading 212 Agent Skill for Claude Code and OpenClaw enabling portfolio inspection, order history queries, and demo or live equity order management (requires Trading 212 API credentials; set T212_ENV=demo for paper trading).
+- [valuedge-app/investment-research-desk](https://github.com/valuedge-app/investment-research-desk) - 114 equity research `SKILL.md` workflows and Markdown worksheets (one-page memos, implied EPS growth hurdles, ETF overlap bounds, financial forensics, and backtest audits) plus 16 optional ValuEdge Streamable HTTP MCP endpoints for Cursor and Grok Build; research-only with no order execution (offline worksheets need no key; hosted MCP connectors offer a free tier with paid plans for higher limits).
 - [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) - Zero-runtime collection of 34 structured US equity investment analysis prompt frameworks for Claude Code, Cursor, Gemini CLI, GitHub Copilot, and ChatGPT (no API keys or subscriptions required).
 - [zen-tradings/retail-skills-us](https://github.com/zen-tradings/retail-skills-us) - Skills tailored for US equity rule enforcement, tax-loss harvesting, and retail algorithmic setups.
 
