@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-363-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-364-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@
 |:--|:--|--:|
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 156 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 95 |
-| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 61 |
+| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 62 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 19 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 363 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 364 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -478,6 +478,7 @@ flowchart LR
 - [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) - Massive.com（原 Polygon.io）官方 MCP，提供美股、期权链、外汇与加密数据的 search/call/query 工具，内置 Black-Scholes 希腊字母与内存 SQL 分析。
 - [mrgoonie/vnstock-agent](https://github.com/mrgoonie/vnstock-agent) - 集成 `vnstock` 的越南股市数据 Python MCP 服务器与 CLI，提供 21 个 MCP 工具覆盖 HOSE/HNX/UPCOM 实时行情、历史价格、财务报表与公司概况（需免费 `VNSTOCK_API_KEY`）。
 - [msmahdinejad/iran-bourse-mcp](https://github.com/msmahdinejad/iran-bourse-mcp) - 提供德黑兰证券交易所（TSETMC）与 Codal 信息披露数据的 Python MCP 服务器（`uvx iran-bourse-mcp`），支持实时行情、盘口深度、历史价格、市场广度与公告查询，无需 API Key。
+- [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) - 面向韩国股市的免费托管远程 MCP 服务器（12 个只读工具，无需 API Key）与零依赖 Python 包，覆盖 KOSPI/KOSDAQ/KONEX T+1 确定收盘价、带受理时间戳的 DART 公告、业绩及公告后股价路径，远程端点 `https://mcp.aikstockdata.com/mcp`（代码为 MIT 协议；发布数据仅限非商业署名使用）。
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - 基于 yfinance 构建的 Python MCP 服务器，提供股票基本信息、历史 OHLCV 行情、财务报表、财报数据、期权链及 WebP 图表渲染，无需 API Key。
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - 面向公开市场与预测市场研究的 TypeScript MCP 服务器，提供带来源引用的 SEC 文件（10-K/10-Q/8-K/13F）、财报电话会议纪要、财务数据及股票/加密市场数据查询（需 Octagon API Key；含免费额度与付费方案）。
 - [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - OpenBB 核心平台（含 `openbb-mcp-server`），把 100+ 多资产数据源暴露为标准 MCP 工具，附 `SKILL.md` 指南。

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 363,
+    "total_entries": 364,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 156,
       "⚙ Universal Quant Pipeline": 95,
-      "🔌 Quant MCP Servers": 61,
+      "🔌 Quant MCP Servers": 62,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 27,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 34,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 35,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4645,6 +4645,22 @@
       "types": [
         "mcp",
         "cli"
+      ],
+      "auth_hint": "keyless",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "na77tech-creator/aikstockdata",
+      "repo": "na77tech-creator/aikstockdata",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "Free hosted remote MCP server (12 read-only tools, no API key) and zero-dependency Python package for Korean equities: KOSPI/KOSDAQ/KONEX T+1 confirmed closes, DART disclosures with receipt timestamps, earnings, and post-filing price paths, at `https://mcp.aikstockdata.com/mcp` (MIT code; published data is non-commercial with attribution).",
+      "description_zh": "面向韩国股市的免费托管远程 MCP 服务器（12 个只读工具，无需 API Key）与零依赖 Python 包，覆盖 KOSPI/KOSDAQ/KONEX T+1 确定收盘价、带受理时间戳的 DART 公告、业绩及公告后股价路径，远程端点 `https://mcp.aikstockdata.com/mcp`（代码为 MIT 协议；发布数据仅限非商业署名使用）。",
+      "types": [
+        "mcp"
       ],
       "auth_hint": "keyless",
       "mirrored_path": null,
