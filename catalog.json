@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 364,
+    "total_entries": 365,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 156,
       "⚙ Universal Quant Pipeline": 95,
-      "🔌 Quant MCP Servers": 62,
+      "🔌 Quant MCP Servers": 63,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 27,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 35,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 36,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4712,6 +4712,23 @@
         "mcp"
       ],
       "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "siftingio/siftingio-mcp",
+      "repo": "SiftingIO/siftingio-mcp",
+      "url": "https://github.com/SiftingIO/siftingio-mcp",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "Official TypeScript MCP server (`npx -y siftingio-mcp`) exposing 36 tools (no order execution) with WebSocket streaming buffers over stdio or loopback Streamable HTTP for US stocks, crypto, FX, DEX wallets, SEC/EDGAR fundamentals and filing risk-factor diffs, 13F holdings, market calendars, and macro events (requires a SiftingIO API key; free tier and paid plans).",
+      "description_zh": "SiftingIO 官方 TypeScript MCP 服务器（`npx -y siftingio-mcp`），通过 stdio 或本地回环 Streamable HTTP 提供 36 个工具（无下单交易功能）及 WebSocket 流式缓冲，覆盖美股、加密、外汇、DEX 钱包、SEC/EDGAR 基本面与风险因素 diff、13F 持仓、市场日历及宏观事件（需 `SIFTING_API_KEY`；含免费档与付费方案）。",
+      "types": [
+        "mcp",
+        "cli"
+      ],
+      "auth_hint": "paid",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false

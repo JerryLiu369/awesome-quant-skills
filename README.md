@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-364-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-365-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 |:--|:--|--:|
 | 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 156 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 95 |
-| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 62 |
+| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 63 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
 | 📊 [Agent Evaluation & Benchmarks](#-agent-evaluation--benchmarks) | Benchmarks and evals for finance agents | 19 |
 | 🧪 [Miscellaneous & Other Skills](#-miscellaneous--other-skills) | Everything else worth a look | 1 |
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 364 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 365 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -482,6 +482,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - Python MCP server built over yfinance providing stock info, historical OHLCV data, financial statements, earnings, options chains, and WebP chart rendering without requiring an API key.
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - TypeScript MCP server for public and prediction markets research delivering source-backed answers across SEC filings (10-K/10-Q/8-K/13F), earnings transcripts, financials, and stock/crypto market data (needs an Octagon API key; free tier and paid plans).
 - [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Core OpenBB platform featuring `openbb-mcp-server`, exposing 100+ multi-asset financial data providers as standardized MCP tools with bundled `SKILL.md` guides.
+- [SiftingIO/siftingio-mcp](https://github.com/SiftingIO/siftingio-mcp) - Official TypeScript MCP server (`npx -y siftingio-mcp`) exposing 36 tools (no order execution) with WebSocket streaming buffers over stdio or loopback Streamable HTTP for US stocks, crypto, FX, DEX wallets, SEC/EDGAR fundamentals and filing risk-factor diffs, 13F holdings, market calendars, and macro events (requires a SiftingIO API key; free tier and paid plans).
 - [Tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) - Indian equity market MCP server for NSE and BSE covering ~8,000 stocks across 62 tools (quotes, fundamentals, corporate actions, F&O options chains, and screeners) via OAuth or local stdio/uvx (needs a Tapetide token; free 7-day trial, paid plans thereafter).
 - [TickDB/tickdb-unified-realtime-marketdata-api](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api) - Unified real-time market data API, agent skill, and self-hostable or hosted FastMCP server (`mcp/tickdb_mcp/`) covering US/HK/A-share equities, forex, precious metals, indices, futures, and crypto (needs a TickDB API key; paid subscription tiers with trial key).
 - [twelvedata/mcp](https://github.com/twelvedata/mcp) - Official Twelve Data MCP server for global prices, technical indicators, fundamentals, earnings and dividends, deployable hosted or locally over stdio.
