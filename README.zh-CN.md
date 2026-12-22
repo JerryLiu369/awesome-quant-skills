@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-365-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-366-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 156 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 95 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 365 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 366 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -223,6 +223,7 @@ flowchart LR
 - [ZICXR/A-Stock-Skills](https://github.com/ZICXR/A-Stock-Skills) - 专为 Claude Code 设计的 A 股分析技能集，包含 10 个核心 `SKILL.md` 与可执行 Python CLI，覆盖多源行情容灾、Parquet 缓存、技术分析、量化选股、交易复盘与报告生成，不接入实盘券商账户（公开源免费，Tushare Token 可选）。
 
 ### 加密与 Web3 市场
+- [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - 面向 Claude Code（含插件）与 Codex 的双 `SKILL.md` 技能套件：涵盖 Hyperliquid 与 Lighter 行情数据查询，以及面向 Hyperliquid 永续合约的确定性 Rust 回测引擎（`0xbt`、Python 接口），内置手续费与资金费率、试验台账 deflated Sharpe、时钟相位检验、滚动验证、封存留出集与钱包风格反演，仅支持模拟盘不执行实盘下单（需 `OXARCHIVE_API_KEY`；免费档覆盖近 30 天，更长历史需付费方案）。
 - [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) - 面向 Kalshi 预测市场的端到端 MCP 服务器，默认运行于 Kalshi 沙盒环境，支持市场发现、结算规则 PDF 解析及订单管理（需配置 Kalshi 沙盒或生产 RSA 凭据）。
 - [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) - 本地 MCP 服务，聚合 CoinGecko、CoinMarketCap 与 DeFiLlama（协议 TVL、历史峰值、周期变动），无需外部 API Key。
 - [AlgoVaultLabs/crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - 多场所衍生品情报 MCP 服务，内置 20 个 Anthropic agent skill，扫描 7 家永续合约交易所的跨所资金费率套利。

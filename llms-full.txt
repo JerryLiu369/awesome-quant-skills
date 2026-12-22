@@ -1,4 +1,4 @@
-# Awesome Quant Skills — Full Compact Index (365 entries, 45 mirrored skills)
+# Awesome Quant Skills — Full Compact Index (366 entries, 45 mirrored skills)
 
 > Repo: https://github.com/JerryLiu369/awesome-quant-skills
 > Research & educational use only — default to paper trading and human approval (SECURITY.md).
@@ -62,7 +62,7 @@ llmquant-macro | llmquant-macro | global-equities | companion-refs | Upstream li
 llmquant-risk | llmquant-risk | portfolio-risk | companion-refs | Upstream license | skills/portfolio-risk/llmquant-risk/SKILL.md
 openquant-trading | openquant-trading | portfolio-risk | standalone | Upstream license | skills/portfolio-risk/openquant-trading/SKILL.md
 
-## Directory Entries (365)
+## Directory Entries (366)
 
 Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 
@@ -129,6 +129,7 @@ Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 - ZICXR/A-Stock-Skills | [skill,cli] | [keyless] | https://github.com/ZICXR/A-Stock-Skills | Suite of 10 core Claude Code `SKILL.md` modules with executable…
 
 #### Crypto & Web3 Markets
+- 0xArchiveIO/0xarchive-quant | [skill,framework] | [paid] | https://github.com/0xArchiveIO/0xarchive-quant | Two `SKILL.md` skills (Claude Code plugin and Codex) combining…
 - 9crusher/mcp-server-kalshi | [skill,mcp] | [api_key] | https://github.com/9crusher/mcp-server-kalshi | End-to-end Kalshi prediction-market MCP server that defaults to…
 - aaronjmars/web3-research-mcp | [mcp] | [api_key] | https://github.com/aaronjmars/web3-research-mcp | Local MCP server bundling CoinGecko, CoinMarketCap and…
 - AlgoVaultLabs/crypto-quant-signal-mcp | [skill,mcp] | [unspecified] | https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp | Multi-venue derivatives intelligence MCP server with 20…

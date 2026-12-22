@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 365,
+    "total_entries": 366,
     "mirrored_skills": 45,
     "sections": {
-      "🌐 Vertical Market Stacks": 156,
+      "🌐 Vertical Market Stacks": 157,
       "⚙ Universal Quant Pipeline": 95,
       "🔌 Quant MCP Servers": 63,
       "🏗 Skill-Native Quant Frameworks": 31,
@@ -14,7 +14,7 @@
     },
     "subsections": {
       "🌐 Vertical Market Stacks > China A-Shares & Domestic Futures": 58,
-      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 69,
+      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 70,
       "🌐 Vertical Market Stacks > US & Global Equities": 29,
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
@@ -1003,6 +1003,23 @@
         "cli"
       ],
       "auth_hint": "keyless",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "0xarchiveio/0xarchive-quant",
+      "repo": "0xArchiveIO/0xarchive-quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "section": "🌐 Vertical Market Stacks",
+      "subsection": "Crypto & Web3 Markets",
+      "description_en": "Two `SKILL.md` skills (Claude Code plugin and Codex) combining a Hyperliquid and Lighter market-data query skill with a deterministic Rust backtesting engine (`0xbt`, Python API) for Hyperliquid perpetuals featuring fees, funding, trial-ledger deflated Sharpe, clock-phase checks, walk-forward validation, a sealed holdout, and wallet reverse-engineering; paper trading only, no live orders (requires `OXARCHIVE_API_KEY`; free tier covers the last 30 days, longer history is paid).",
+      "description_zh": "面向 Claude Code（含插件）与 Codex 的双 `SKILL.md` 技能套件：涵盖 Hyperliquid 与 Lighter 行情数据查询，以及面向 Hyperliquid 永续合约的确定性 Rust 回测引擎（`0xbt`、Python 接口），内置手续费与资金费率、试验台账 deflated Sharpe、时钟相位检验、滚动验证、封存留出集与钱包风格反演，仅支持模拟盘不执行实盘下单（需 `OXARCHIVE_API_KEY`；免费档覆盖近 30 天，更长历史需付费方案）。",
+      "types": [
+        "skill",
+        "framework"
+      ],
+      "auth_hint": "paid",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false
