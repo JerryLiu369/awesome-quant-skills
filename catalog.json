@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 366,
+    "total_entries": 367,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 157,
-      "⚙ Universal Quant Pipeline": 95,
+      "⚙ Universal Quant Pipeline": 96,
       "🔌 Quant MCP Servers": 63,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
@@ -19,7 +19,7 @@
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
-      "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 27,
+      "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 28,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
       "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 36,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
@@ -3804,6 +3804,22 @@
         "framework"
       ],
       "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "photon-research/photontest",
+      "repo": "photon-research/photontest",
+      "url": "https://github.com/photon-research/photontest",
+      "section": "⚙ Universal Quant Pipeline",
+      "subsection": "4. Backtesting & Safety Auditing",
+      "description_en": "Portfolio backtester with a local MCP server: an agent writes a strategy, checks it, runs it and reads back the trades. Many strategies share one account, rules that directly ask for future prices are refused, and an example shows S&P 500 membership by date (no API key for the quick start; live trading is a separate paid add-on).",
+      "description_zh": "带本地 MCP 服务器的组合回测工具：agent 编写策略、检查、运行并读取成交记录。多个策略共用一个账户，直接引用未来价格的规则会被拒绝，并附有按日期使用标普 500 成分股的示例（快速入门无需 API key；实盘交易是单独的付费插件）。",
+      "types": [
+        "mcp"
+      ],
+      "auth_hint": "keyless",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false
