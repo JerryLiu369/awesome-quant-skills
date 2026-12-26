@@ -2,13 +2,13 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
+    "total_entries": 368,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 157,
       "⚙ Universal Quant Pipeline": 96,
       "🔌 Quant MCP Servers": 63,
-      "🏗 Skill-Native Quant Frameworks": 31,
+      "🏗 Skill-Native Quant Frameworks": 32,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
     },
@@ -5395,6 +5395,24 @@
       "description_zh": "A 股「研究→交易」投研工作台，16+ 子 Agent 协作、各角色由 28 个 `SKILL.md` 定义，覆盖研报解析、因子筛选与多空风控辩论。",
       "types": [
         "skill",
+        "framework"
+      ],
+      "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "kcnyu/clawock",
+      "repo": "KCNyu/clawock",
+      "url": "https://github.com/KCNyu/clawock",
+      "section": "🏗 Skill-Native Quant Frameworks",
+      "subsection": null,
+      "description_en": "Harness-agnostic HK and US stock analysis and portfolio risk workflow (`SKILL.md` + Python CLI) for Claude Code, Codex, OpenClaw, and DeepSeek Harness, with certified evidence packs, mandatory bull/bear opposition, deterministic FX/book reconciliation, out-of-sample strategy-lab gates, and a public code-graded scorecard (no automated brokerage execution; uses your own LLM harness).",
+      "description_zh": "跨 harness 的港美股投研与组合风控工作流（`SKILL.md` + Python CLI），适配 Claude Code、Codex、OpenClaw 与 DeepSeek Harness，提供证据包哈希认证、强制多空对抗、确定性资金/汇率对账、样本外策略演进闸与公开代码结算计分板（不自动下单，模型与密钥留在本地运行环境）。",
+      "types": [
+        "skill",
+        "cli",
         "framework"
       ],
       "auth_hint": "unspecified",

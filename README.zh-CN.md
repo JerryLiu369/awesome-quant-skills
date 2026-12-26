@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-368-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -27,7 +27,7 @@
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 96 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
-| 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
+| 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 32 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 19 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
 
@@ -533,6 +533,7 @@ flowchart LR
 - [HimanshuJ16/Algo-Trading-Skills](https://github.com/HimanshuJ16/Algo-Trading-Skills) - 涵盖 16 个工程领域（券商 API、回测、风控、执行、机器学习、合规等）的 501 个 `agentskills.io` 量化交易 Skill 库，均附 Python 参考实现与 20,291 项单元测试，兼容 Claude Code、Copilot、Codex、Cursor 与 Gemini CLI。
 - [hsliuping/tradingagents-cn](https://github.com/hsliuping/TradingAgents-CN) - 多智能体 A 股研究平台（FastAPI + Vue 3 + MongoDB/Redis），分析师智能体以辩论方式完成单股与主题研究、覆盖 6000 余只标的的自然语言选股与模拟交易，并提供自定义数据获取技能中心；采用混合授权，核心引擎为 Apache-2.0，应用层为源码可见许可。
 - [jesson-hh/financial-analyst](https://github.com/jesson-hh/financial-analyst) - A 股「研究→交易」投研工作台，16+ 子 Agent 协作、各角色由 28 个 `SKILL.md` 定义，覆盖研报解析、因子筛选与多空风控辩论。
+- [KCNyu/clawock](https://github.com/KCNyu/clawock) - 跨 harness 的港美股投研与组合风控工作流（`SKILL.md` + Python CLI），适配 Claude Code、Codex、OpenClaw 与 DeepSeek Harness，提供证据包哈希认证、强制多空对抗、确定性资金/汇率对账、样本外策略演进闸与公开代码结算计分板（不自动下单，模型与密钥留在本地运行环境）。
 - [kyky2347/ALTA](https://github.com/kyky2347/ALTA) - 本地多智能体市场研究工作台：四个专职 scout 智能体发掘机会，独立评审智能体质证证据，策略台比较不同标的；配有操作台、影子模拟，以及与授权分离的券商执行边界。
 - [Liu-Ming-Yu/alpha-forge](https://github.com/Liu-Ming-Yu/alpha-forge) - 面向系统化交易的 Agentic AI 操作系统，整合 LLM 原生研究、表征学习、账户级组合编排与带熔断开关及持久化日志的 IBKR 故障关闭执行链路（券商执行链路需 Interactive Brokers 账户）。
 - [longsurf-ai/openchart](https://github.com/longsurf-ai/openchart) - 开源图表与交易桌面工作台：智能体在其中完成统计与技术分析、盯盘告警并开展自主研究，同时内置用于行情分析的 Tea 语言，提供 AGENTS.md 协作契约与自托管路径。
