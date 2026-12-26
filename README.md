@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-368-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 |:--|:--|--:|
 | 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 157 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 96 |
-| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 63 |
+| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 64 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
 | 📊 [Agent Evaluation & Benchmarks](#-agent-evaluation--benchmarks) | Benchmarks and evals for finance agents | 19 |
 | 🧪 [Miscellaneous & Other Skills](#-miscellaneous--other-skills) | Everything else worth a look | 1 |
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 366 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 368 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -460,6 +460,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) - Comprehensive TradingView MCP server providing 39 tools for multi-timeframe technical indicators, market screeners, backtests, and sentiment analysis across equities, crypto, forex, and futures.
 - [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) - Official DC Hub MCP server: the orchestration layer for data center and energy intelligence. Agents call `execute_plan` first for dated, cited answers on electricity and natural gas prices, power grid and interconnection queues, data center and colocation markets, fiber, site selection and capacity, including the Data Center Power Index (DCPI). Remote streamable-http endpoint `https://dchub.cloud/mcp` for Claude Code, Codex and other MCP clients; `DCHUB_API_KEY` is optional.
 - [bidouilles/mcp-tradingview-server](https://github.com/bidouilles/mcp-tradingview-server) - FastMCP server providing direct tool access to TradingView technical indicators (RSI, MACD, EMAs) and OHLCV candlestick feeds.
+- [CondorEdge/condoredge-mcp](https://github.com/CondorEdge/condoredge-mcp) - Remote Streamable HTTP MCP server and portable `SKILL.md` exposing 61 read-only institutional tools: 10 central-bank OIS deconvolutions, Cboe `COR1M` implied correlation & dispersion, dealer gamma walls, 24-asset Yang-Zhang vol radar, SPX box-spread loans, 27,010-fund N-PORT X-ray, and 4-venue prediction-market fair values (Polymarket, Polymarket US, Hyperliquid, Limitless). Keyless sandbox (`3/day`), free `$0` account (`15/day`), and optional Pro/Desk quotas.
 - [cfdude/mcp-finnhub](https://github.com/cfdude/mcp-finnhub) - FastMCP server over the Finnhub API covering real-time quotes, technical analysis with pattern recognition, fundamentals, price targets, insider transactions and sentiment.
 - [chrisryugj/korean-dart-mcp](https://github.com/chrisryugj/korean-dart-mcp) - TypeScript MCP server and CLI wrapping 83 Korean OpenDART FSS disclosure APIs into 15 tools for corporate filings, XBRL financials, insider/equity ownership, and HWP/PDF attachment conversion (needs a free OpenDART `DART_API_KEY`, 20,000 calls/day).
 - [cyanheads/secedgar-mcp-server](https://github.com/cyanheads/secedgar-mcp-server) - TypeScript MCP server over stdio or Streamable HTTP offering 16 tools to search SEC EDGAR filings back to 1993, parse XBRL financials, and inspect institutional/insider ownership (no API key required; only `EDGAR_USER_AGENT` header).

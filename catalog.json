@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
+    "total_entries": 368,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 157,
       "⚙ Universal Quant Pipeline": 96,
-      "🔌 Quant MCP Servers": 63,
+      "🔌 Quant MCP Servers": 64,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 28,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 36,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 37,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4353,6 +4353,23 @@
         "mcp"
       ],
       "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "condoredge/condoredge-mcp",
+      "repo": "CondorEdge/condoredge-mcp",
+      "url": "https://github.com/CondorEdge/condoredge-mcp",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "Remote Streamable HTTP MCP server and portable `SKILL.md` exposing 61 read-only institutional tools: 10 central-bank OIS deconvolutions, Cboe `COR1M` implied correlation & dispersion, dealer gamma walls, 24-asset Yang-Zhang vol radar, SPX box-spread loans, 27,010-fund N-PORT X-ray, and 4-venue prediction-market fair values (Polymarket, Polymarket US, Hyperliquid, Limitless). Keyless sandbox (`3/day`), free `$0` account (`15/day`), and optional Pro/Desk quotas.",
+      "description_zh": "远程 Streamable HTTP MCP 服务与可移植 `SKILL.md`，提供 61 个只读机构级工具：10 家央行 OIS 隐含路径、Cboe `COR1M` 隐含相关性与离散度、做市商 Gamma 墙、24 资产波动率雷达、SPX 箱式价差融资、27,010 只基金 N-PORT 穿透，以及 4 平台预测市场公允价值（Polymarket、Polymarket US、Hyperliquid、Limitless）；支持免密沙盒（3 次/天）、免费账户（15 次/天）及可选 Pro/Desk 配额。",
+      "types": [
+        "skill",
+        "mcp"
+      ],
+      "auth_hint": "keyless",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false

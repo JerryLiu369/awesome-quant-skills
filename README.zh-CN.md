@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-368-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@
 |:--|:--|--:|
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 96 |
-| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
+| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 64 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 19 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 366 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 368 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -460,6 +460,7 @@ flowchart LR
 - [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) - 涵盖 39 个工具的 TradingView MCP 服务，支持股票、加密、外汇与期货的多周期技术指标计算、市场选股筛选器、回测及情绪分析。
 - [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) - DC Hub 官方 MCP 服务：数据中心与能源情报的编排层。先调用 `execute_plan`，即可获得电力与天然气价格、电网与并网排队、数据中心与托管（colocation）市场、光纤、选址与容量方面带日期和引用的答案，包括 Data Center Power Index (DCPI)。远程 streamable-http 端点 `https://dchub.cloud/mcp`，适用于 Claude Code、Codex 等 MCP 客户端；`DCHUB_API_KEY` 可选。
 - [bidouilles/mcp-tradingview-server](https://github.com/bidouilles/mcp-tradingview-server) - FastMCP 服务，直调 TradingView 技术指标（RSI、MACD、EMA）与 OHLCV 蜡烛流。
+- [CondorEdge/condoredge-mcp](https://github.com/CondorEdge/condoredge-mcp) - 远程 Streamable HTTP MCP 服务与可移植 `SKILL.md`，提供 61 个只读机构级工具：10 家央行 OIS 隐含路径、Cboe `COR1M` 隐含相关性与离散度、做市商 Gamma 墙、24 资产波动率雷达、SPX 箱式价差融资、27,010 只基金 N-PORT 穿透，以及 4 平台预测市场公允价值（Polymarket、Polymarket US、Hyperliquid、Limitless）；支持免密沙盒（3 次/天）、免费账户（15 次/天）及可选 Pro/Desk 配额。
 - [cfdude/mcp-finnhub](https://github.com/cfdude/mcp-finnhub) - 基于 Finnhub API 的 FastMCP 服务，覆盖实时行情、含形态识别的技术分析、基本面、目标价、内部人交易与市场情绪。
 - [chrisryugj/korean-dart-mcp](https://github.com/chrisryugj/korean-dart-mcp) - 将韩国金融监督院 OpenDART 83 个电子披露接口封装为 15 个工具的 TypeScript MCP 服务器与 CLI，支持公司公告、XBRL 财报、内部人持股及 HWP/PDF 附件转 Markdown（需免费 OpenDART `DART_API_KEY`，每日限额 20,000 次）。
 - [cyanheads/secedgar-mcp-server](https://github.com/cyanheads/secedgar-mcp-server) - 支持 stdio 与 Streamable HTTP 的 TypeScript MCP 服务器，提供 16 个工具用于检索 1993 年以来的 SEC EDGAR 公告、解析 XBRL 财务报表及查询机构与内部人持股（无需 API Key，仅需设置 `EDGAR_USER_AGENT`）。
