@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
+    "total_entries": 368,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 157,
       "⚙ Universal Quant Pipeline": 96,
-      "🔌 Quant MCP Servers": 63,
+      "🔌 Quant MCP Servers": 64,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 28,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 36,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 37,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4745,6 +4745,22 @@
         "mcp"
       ],
       "auth_hint": "unspecified",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "r7lab/crypto-arb-mcp",
+      "repo": "R7lab/crypto-arb-mcp",
+      "url": "https://github.com/R7lab/crypto-arb-mcp",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "Zero-dependency MIT Python MCP server (stdio, Streamable HTTP, GHCR OCI) exposing 4 read-only tools for 5-exchange perp funding/basis spreads (Binance, Bybit, OKX, Bitget, Hyperliquid), spot technical indicators, KRW Kimchi spreads, and Polymarket/Kalshi/Manifold spreads (no API key required; research only).",
+      "description_zh": "零依赖 MIT Python MCP 服务（stdio / Streamable HTTP / GHCR 镜像），提供 4 个只读工具：5 家交易所永续资金费率与基差矩阵（Binance、Bybit、OKX、Bitget、Hyperliquid）、现货技术指标、韩国泡菜溢价与 Polymarket/Kalshi/Manifold 预测市场价差（无需 API Key，仅供研究）。",
+      "types": [
+        "mcp"
+      ],
+      "auth_hint": "keyless",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false
