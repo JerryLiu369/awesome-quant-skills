@@ -1,4 +1,4 @@
-# Awesome Quant Skills — Full Compact Index (367 entries, 45 mirrored skills)
+# Awesome Quant Skills — Full Compact Index (368 entries, 45 mirrored skills)
 
 > Repo: https://github.com/JerryLiu369/awesome-quant-skills
 > Research & educational use only — default to paper trading and human approval (SECURITY.md).
@@ -62,7 +62,7 @@ llmquant-macro | llmquant-macro | global-equities | companion-refs | Upstream li
 llmquant-risk | llmquant-risk | portfolio-risk | companion-refs | Upstream license | skills/portfolio-risk/llmquant-risk/SKILL.md
 openquant-trading | openquant-trading | portfolio-risk | standalone | Upstream license | skills/portfolio-risk/openquant-trading/SKILL.md
 
-## Directory Entries (367)
+## Directory Entries (368)
 
 Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 
@@ -221,6 +221,7 @@ Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 - Oft3r/agentic-trading-desk | [skill,mcp] | [unspecified] | https://github.com/Oft3r/agentic-trading-desk | Personal trading desk for stocks and ETFs that pairs a SKILL.md…
 - pseudo-longinus/quant-buddy-skills | [skill] | [paid] | https://github.com/pseudo-longinus/quant-buddy-skills | Full infrastructure skills covering US/HK equities, macro… [mirror:skills/china-markets/quant-buddy/SKILL.md]
 - quant-sentiment-ai/claude-equity-research | [skill] | [api_key] | https://github.com/quant-sentiment-ai/claude-equity-research | Claude Code plugin generating structured equity research…
+- quantset/skills | [skill,mcp] | [paid] | https://github.com/quantset/skills | Ten `SKILL.md` workflows (stock screening, SEC 10-K/10-Q/8-K…
 - rollingSirius/equity-research-skill | [skill,framework] | [unspecified] | https://github.com/rollingSirius/equity-research-skill | Single-skill equity research framework that drives a…
 - simonlin1212/global-stock-data | [skill] | [keyless] | https://github.com/simonlin1212/global-stock-data | Zero-auth market data skill for Claude Code / Codex with 50+…
 - star23/Day1Global-Skills | [skill,framework] | [unspecified] | https://github.com/star23/Day1Global-Skills | Five packaged finance skills (us-value-investing…

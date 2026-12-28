@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-368-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 158 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 96 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
@@ -315,6 +315,7 @@ flowchart LR
 - [oft3r/agentic-trading-desk](https://github.com/Oft3r/agentic-trading-desk) - 面向股票与 ETF 的个人交易台：SKILL.md 工作流配纯标准库 Python 指标脚本（EMA、RSI、MACD、TRIX、布林带）与三支柱打分模型，数据经 Robinhood MCP 获取（需开通 Robinhood MCP）。
 - [pseudo-longinus/quant-buddy-skills](https://github.com/pseudo-longinus/quant-buddy-skills) - 覆盖美/港股行情、宏观指标与多资产筛选的全套基建 skill（镜像于 `skills/china-markets/quant-buddy/SKILL.md`；需商业 API 后端）。
 - [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research) - 面向 Claude Code 的美股投研插件，通过单一斜杠命令生成涵盖基本面、技术指标与风险评估的结构化个股研报（仅研究分析，无需外部 API 密钥）。
+- [quantset/skills](https://github.com/quantset/skills) - 10 份 `SKILL.md` 投研工作流（多因子选股、SEC 10-K/10-Q/8-K 公告检索、一页纸公司概览、DCF 估值、可比公司分析、财务排雷、财报前瞻与复盘、投资备忘录及 ETF 穿透持仓透视），支持 Claude Code、Codex、Cursor 与 Hermes，经托管的 OAuth/API Key MCP 服务 `https://api.quantset.dev/mcp` 查询 67 个市场 9 万+ 标的、无前视偏差的 SEC XBRL 时点报表与 4,899 只 ETF 持仓（仅限研究且只读；示例标的可用免注册 `mw_demo` 沙盒，注册赠 250 免费积分，付费套餐 19 美元/月起）。
 - [rollingsirius/equity-research-skill](https://github.com/rollingSirius/equity-research-skill) - 单技能个股研究框架，按九章结构产出机构级研报（商业模式、护城河、财务、估值、目标价、多空逻辑），自带行业参考资料与出报告脚本。
 - [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) - 面向 Claude Code / Codex 的免 auth 行情 skill，50+ 接口，覆盖 CBOE 期权 Greeks、0DTE 资金流与 38 家央行政策利率。
 - [star23/day1global-skills](https://github.com/star23/Day1Global-Skills) - 五个打包技能（us-value-investing、tech-earnings-deepdive、us-market-sentiment、macro-liquidity、btc-bottom-model），基于 ROE 可持续性、负债安全、自由现金流质量与护城河四维度框架，用于美股与宏观研判。

@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
+    "total_entries": 368,
     "mirrored_skills": 45,
     "sections": {
-      "🌐 Vertical Market Stacks": 157,
+      "🌐 Vertical Market Stacks": 158,
       "⚙ Universal Quant Pipeline": 96,
       "🔌 Quant MCP Servers": 63,
       "🏗 Skill-Native Quant Frameworks": 31,
@@ -15,7 +15,7 @@
     "subsections": {
       "🌐 Vertical Market Stacks > China A-Shares & Domestic Futures": 58,
       "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 70,
-      "🌐 Vertical Market Stacks > US & Global Equities": 29,
+      "🌐 Vertical Market Stacks > US & Global Equities": 30,
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
@@ -2507,6 +2507,23 @@
         "skill"
       ],
       "auth_hint": "api_key",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "quantset/skills",
+      "repo": "quantset/skills",
+      "url": "https://github.com/quantset/skills",
+      "section": "🌐 Vertical Market Stacks",
+      "subsection": "US & Global Equities",
+      "description_en": "Ten `SKILL.md` workflows (stock screening, SEC 10-K/10-Q/8-K filing research, tear sheets, DCF, trading comps, forensic red flags, earnings playbooks, investment memos, and ETF look-through portfolio x-ray) for Claude Code, Codex, Cursor, and Hermes over the hosted OAuth/API-key MCP server at `https://api.quantset.dev/mcp`, covering 90k+ global listings across 67 countries, point-in-time SEC XBRL statements, and 4,899 ETF holdings (research-only, read-only; keyless `mw_demo` sandbox on sample tickers, 250 free starter credits on signup, paid plans from USD 19/month).",
+      "description_zh": "10 份 `SKILL.md` 投研工作流（多因子选股、SEC 10-K/10-Q/8-K 公告检索、一页纸公司概览、DCF 估值、可比公司分析、财务排雷、财报前瞻与复盘、投资备忘录及 ETF 穿透持仓透视），支持 Claude Code、Codex、Cursor 与 Hermes，经托管的 OAuth/API Key MCP 服务 `https://api.quantset.dev/mcp` 查询 67 个市场 9 万+ 标的、无前视偏差的 SEC XBRL 时点报表与 4,899 只 ETF 持仓（仅限研究且只读；示例标的可用免注册 `mw_demo` 沙盒，注册赠 250 免费积分，付费套餐 19 美元/月起）。",
+      "types": [
+        "skill",
+        "mcp"
+      ],
+      "auth_hint": "paid",
       "mirrored_path": null,
       "mirrored_paths": [],
       "archived": false
