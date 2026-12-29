@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-368-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@
 |:--|:--|--:|
 | 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 96 |
-| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
+| 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 64 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
 | 📊 [Agent 评测与基准](#-agent-评测与基准) | 金融 agent 的评测与基准 | 19 |
 | 🧪 [其他 Skill](#-其他-skill) | 其他值得一看的内容 | 1 |
@@ -517,6 +517,7 @@ flowchart LR
 - [tastytrade/tastytrade-mcp](https://github.com/tastytrade/tastytrade-mcp) - Tastytrade 官方 TypeScript MCP 服务，提供 84 个基于 REST 与 DXLink 的工具用于行情、期权链、账户余额及需 dry-run 单次确认令牌的下单流程（需 OAuth 凭据；默认连生产环境，可用 TASTYTRADE_ENV=sandbox 或 TASTYTRADE_READ_ONLY=1 保护）。
 - [verygoodplugins/robinhood-mcp](https://github.com/verygoodplugins/robinhood-mcp) - 基于 `robin_stocks` 的只读 Python MCP 服务器（`uvx robinhood-mcp`），用于查询 Robinhood 持仓、期权头寸与账户组合研究（需 Robinhood 账号登录与双重验证；不支持仅启用通行密钥的账号）。
 - [visusnet/coinbase-mcp-server](https://github.com/visusnet/coinbase-mcp-server) - 集成 Coinbase Advanced Trading API 的 MCP 服务与原生 Claude Skill（`coinbase-trading`），支持自主交易执行。
+- [wangdada8208/finhot-mcp](https://github.com/wangdada8208/finhot-mcp) - 免费托管的远程 Streamable HTTP MCP 服务器（7 个只读工具，无需 API Key），提供中英双语中国与全球财经新闻、热点事件聚合及日报/周报/月报（保留原文链接），远程端点 `https://finhot.wangdada8208.xyz/api/mcp`（MIT 协议文档与配置仓库；托管后端闭源，免费只读限非商业使用）。
 - [webull-inc/webull-openapi-mcp](https://github.com/webull-inc/webull-openapi-mcp) - 微牛（Webull）官方 OpenAPI Python MCP 服务与 CLI，支持美港股与期权行情、账户查询、订单预览与下单，默认运行于 UAT 沙盒并支持只读工具集过滤（需 Webull App Key/Secret）。
 
 <p align="right"><a href="#top">⬆ 回到顶部</a></p>

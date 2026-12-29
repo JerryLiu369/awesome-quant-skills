@@ -1,4 +1,4 @@
-# Awesome Quant Skills — Full Compact Index (367 entries, 45 mirrored skills)
+# Awesome Quant Skills — Full Compact Index (368 entries, 45 mirrored skills)
 
 > Repo: https://github.com/JerryLiu369/awesome-quant-skills
 > Research & educational use only — default to paper trading and human approval (SECURITY.md).
@@ -62,7 +62,7 @@ llmquant-macro | llmquant-macro | global-equities | companion-refs | Upstream li
 llmquant-risk | llmquant-risk | portfolio-risk | companion-refs | Upstream license | skills/portfolio-risk/llmquant-risk/SKILL.md
 openquant-trading | openquant-trading | portfolio-risk | standalone | Upstream license | skills/portfolio-risk/openquant-trading/SKILL.md
 
-## Directory Entries (367)
+## Directory Entries (368)
 
 Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 
@@ -406,6 +406,7 @@ Format: `- Owner/Repo | [types] | [auth] | URL | concise description`
 - tastytrade/tastytrade-mcp | [mcp] | [broker_account] | https://github.com/tastytrade/tastytrade-mcp | Official Tastytrade TypeScript MCP server exposing 84 REST and…
 - verygoodplugins/robinhood-mcp | [skill,mcp,cli] | [broker_account] | https://github.com/verygoodplugins/robinhood-mcp | Read-only Python MCP server (`uvx robinhood-mcp`) wrapping…
 - visusnet/coinbase-mcp-server | [skill,mcp] | [unspecified] | https://github.com/visusnet/coinbase-mcp-server | MCP server and native Claude Skill (`coinbase-trading`)…
+- wangdada8208/finhot-mcp | [mcp] | [keyless] | https://github.com/wangdada8208/finhot-mcp | Free hosted remote Streamable HTTP MCP server (7 read-only…
 - webull-inc/webull-openapi-mcp | [mcp,cli] | [unspecified] | https://github.com/webull-inc/webull-openapi-mcp | Official Webull OpenAPI Python MCP server and CLI supporting…
 
 ### 🏗 Skill-Native Quant Frameworks

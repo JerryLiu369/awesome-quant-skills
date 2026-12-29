@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-368-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -26,7 +26,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 |:--|:--|--:|
 | 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 157 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 96 |
-| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 63 |
+| 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 64 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
 | 📊 [Agent Evaluation & Benchmarks](#-agent-evaluation--benchmarks) | Benchmarks and evals for finance agents | 19 |
 | 🧪 [Miscellaneous & Other Skills](#-miscellaneous--other-skills) | Everything else worth a look | 1 |
@@ -517,6 +517,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [tastytrade/tastytrade-mcp](https://github.com/tastytrade/tastytrade-mcp) - Official Tastytrade TypeScript MCP server exposing 84 REST and DXLink tools for quotes, option chains, balances, and dry-run-token-gated order entry (requires Tastytrade OAuth credentials; defaults to production, set TASTYTRADE_ENV=sandbox or TASTYTRADE_READ_ONLY=1).
 - [verygoodplugins/robinhood-mcp](https://github.com/verygoodplugins/robinhood-mcp) - Read-only Python MCP server (`uvx robinhood-mcp`) wrapping `robin_stocks` for Robinhood portfolio holdings, positions, options, and account research (needs Robinhood account login and MFA verification; not compatible with passkey-only accounts).
 - [visusnet/coinbase-mcp-server](https://github.com/visusnet/coinbase-mcp-server) - MCP server and native Claude Skill (`coinbase-trading`) integrating Coinbase Advanced Trading API for autonomous trade execution.
+- [wangdada8208/finhot-mcp](https://github.com/wangdada8208/finhot-mcp) - Free hosted remote Streamable HTTP MCP server (7 read-only tools, no API key) for bilingual China and global financial news, clustered hot stories, and daily/weekly/monthly market briefs with original source links, at https://finhot.wangdada8208.xyz/api/mcp (MIT docs/config repo; hosted backend is proprietary and free for non-commercial read-only access).
 - [webull-inc/webull-openapi-mcp](https://github.com/webull-inc/webull-openapi-mcp) - Official Webull OpenAPI Python MCP server and CLI supporting US/HK equities and options quotes, account inspection, order previews, and execution, defaulting to UAT sandbox with read-only toolset filtering (requires Webull App Key and Secret).
 
 <p align="right"><a href="#top">⬆ back to top</a></p>
