@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
+    "total_entries": 368,
     "mirrored_skills": 45,
     "sections": {
       "🌐 Vertical Market Stacks": 157,
       "⚙ Universal Quant Pipeline": 96,
-      "🔌 Quant MCP Servers": 63,
+      "🔌 Quant MCP Servers": 64,
       "🏗 Skill-Native Quant Frameworks": 31,
       "📊 Agent Evaluation & Benchmarks": 19,
       "🧪 Miscellaneous & Other Skills": 1
@@ -21,7 +21,7 @@
       "⚙ Universal Quant Pipeline > 3. Portfolio & Risk Allocation": 16,
       "⚙ Universal Quant Pipeline > 4. Backtesting & Safety Auditing": 28,
       "⚙ Universal Quant Pipeline > 5. Execution & Order Routing": 11,
-      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 36,
+      "🔌 Quant MCP Servers > Market Feeds & Fundamentals": 37,
       "🔌 Quant MCP Servers > Broker & Exchange Gateways": 27
     }
   },
@@ -4481,6 +4481,24 @@
       "description_zh": "专用 MCP 服务，为 LLM 消费裁剪的 10-K/10-Q 财务报表与行情（需 Financial Datasets API key；付费）。",
       "types": [
         "mcp"
+      ],
+      "auth_hint": "paid",
+      "mirrored_path": null,
+      "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "firecrawl/firecrawl-mcp-server",
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "section": "🔌 Quant MCP Servers",
+      "subsection": "Market Feeds & Fundamentals",
+      "description_en": "MCP server for Claude Code, Codex, Cursor and other MCP clients with Search, Scrape, Parse, Crawl and Map tools that return company news, earnings releases and filing pages as clean Markdown or structured data, plus filings and market data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant-skills&utm_medium=integration) (Search, Scrape and Parse work keyless at a rate limit, other tools need a Firecrawl API key or sign-in; free tier and paid plans).",
+      "description_zh": "面向 Claude Code、Codex、Cursor 及其他 MCP 客户端的 MCP 服务器，提供 Search、Scrape、Parse、Crawl 与 Map 工具，可将公司新闻、财报发布与监管文件页面转为干净的 Markdown 或结构化数据，并可调用 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-quant-skills&utm_medium=integration) 中的监管文件与行情数据提供方（Search、Scrape 与 Parse 可免密钥使用，有频率限制，其他工具需 Firecrawl API Key 或账号登录；含免费档与付费方案）。",
+      "types": [
+        "skill",
+        "mcp",
+        "cli"
       ],
       "auth_hint": "paid",
       "mirrored_path": null,
