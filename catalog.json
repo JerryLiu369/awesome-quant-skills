@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "repo": "JerryLiu369/awesome-quant-skills",
   "stats": {
-    "total_entries": 367,
-    "mirrored_skills": 45,
+    "total_entries": 368,
+    "mirrored_skills": 46,
     "sections": {
-      "🌐 Vertical Market Stacks": 157,
+      "🌐 Vertical Market Stacks": 158,
       "⚙ Universal Quant Pipeline": 96,
       "🔌 Quant MCP Servers": 63,
       "🏗 Skill-Native Quant Frameworks": 31,
@@ -14,7 +14,7 @@
     },
     "subsections": {
       "🌐 Vertical Market Stacks > China A-Shares & Domestic Futures": 58,
-      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 70,
+      "🌐 Vertical Market Stacks > Crypto & Web3 Markets": 71,
       "🌐 Vertical Market Stacks > US & Global Equities": 29,
       "⚙ Universal Quant Pipeline > 1. Data Ingestion & Market Feeds": 23,
       "⚙ Universal Quant Pipeline > 2. Alpha Generation & Factor Mining": 18,
@@ -1055,6 +1055,25 @@
       "auth_hint": "api_key",
       "mirrored_path": null,
       "mirrored_paths": [],
+      "archived": false
+    },
+    {
+      "id": "akgod/marsedge-mcp",
+      "repo": "akgod/marsedge-mcp",
+      "url": "https://github.com/akgod/marsedge-mcp",
+      "section": "🌐 Vertical Market Stacks",
+      "subsection": "Crypto & Web3 Markets",
+      "description_en": "Read-only Streamable HTTP and stdio MCP server, OpenAPI 3.0.3 gateway, and companion SKILL.md scanning 1-second top-of-book perpetual spreads vs 1h-30d directional historical means, 8h-normalized bilateral funding carry across 8,900+ contracts on 15 CEX and Perp DEX venues (crypto and 24/7 tokenized US equities), imminent 45m discrete funding traps, and 4-leg after-fee net PnL across Claude Code, Codex, Cursor, OpenCode, and Hermes (read-only; no API key required; mirrored at `skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md`).",
+      "description_zh": "只读流式 HTTP 与 stdio MCP 服务、OpenAPI 3.0.3 网关及配套 SKILL.md，扫描 15 家 CEX 与 Perp DEX（覆盖加密资产与 7×24 链上美股永续）1 秒一档盘口价差及 1h-30d 同向历史均值偏离、8,900+ 合约 8h 归一化双向资金费率套利、45 分钟临期资费陷阱排雷与 4 腿扣费净利模拟，兼容 Claude Code、Codex、Cursor、OpenCode 与 Hermes（纯只读，免 API key；镜像于 `skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md`）。",
+      "types": [
+        "skill",
+        "mcp"
+      ],
+      "auth_hint": "keyless",
+      "mirrored_path": "skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md",
+      "mirrored_paths": [
+        "skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md"
+      ],
       "archived": false
     },
     {
@@ -6676,6 +6695,17 @@
       "standalone": true,
       "companion_refs": [],
       "description": "Guide for querying DeFi yield and APY data using get_yield_pools. Covers pool filtering by token, chain, protocol, category, stablecoin-only mode, and capacity assessment. Explains APY conventions, lending vs borrowing rates, and sort options. Use when users ask about yields, APY, lending rates, borrowing costs, best pools, or DeFi yield strategies."
+    },
+    {
+      "install_id": "marsedge-perp-arbitrage",
+      "frontmatter_name": "marsedge-perp-arbitrage",
+      "category": "crypto-web3",
+      "path": "skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md",
+      "upstream_url": "https://github.com/akgod/marsedge-mcp",
+      "license": "MIT",
+      "standalone": true,
+      "companion_refs": [],
+      "description": "Evaluate cross-CEX and CEX-vs-Perp-DEX perpetual futures spread mean-reversion, 8h-normalized funding carry, and 45-minute discrete funding traps across 15 venues (crypto and 24/7 tokenized US equities) via free keyless MCP or OpenAPI endpoints."
     },
     {
       "install_id": "okx-dex-market",

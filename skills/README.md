@@ -3,8 +3,8 @@
 
 # Mirrored Skills Catalog / 镜像技能目录
 
-> **45 skills** in **6 categories** (**23 standalone**, **22 with upstream companion refs**), mirrored as `SKILL.md`-only excerpts from upstream projects. Each keeps its original license (see [NOTICE.md](../NOTICE.md)); companion code lives upstream.
-> 本目录由脚本生成，共收录 **45** 个镜像技能（仅 `SKILL.md`，其中 23 个自包含、22 个引用上游配套文件），许可证沿用上游，详见 NOTICE.md。
+> **46 skills** in **6 categories** (**24 standalone**, **22 with upstream companion refs**), mirrored as `SKILL.md`-only excerpts from upstream projects. Each keeps its original license (see [NOTICE.md](../NOTICE.md)); companion code lives upstream.
+> 本目录由脚本生成，共收录 **46** 个镜像技能（仅 `SKILL.md`，其中 24 个自包含、22 个引用上游配套文件），许可证沿用上游，详见 NOTICE.md。
 
 _Generated file — do not edit by hand. Run `python3 scripts/build_catalog.py`._
 
@@ -25,7 +25,7 @@ Targets: `claude`, `hermes`, `codex`, `opencode`, `cursor`, `openclaw`, `gemini`
 - 🧬 [Alpha & Factors / 因子与阿尔法](#alpha-factors) (4)
 - 🧪 [Backtesting & Audit / 回测与审计](#backtesting-audit) (8)
 - 🇨🇳 [China Markets / 中国市场 (A 股 / 期货)](#china-markets) (16)
-- 🪙 [Crypto & Web3 / 加密与 Web3](#crypto-web3) (8)
+- 🪙 [Crypto & Web3 / 加密与 Web3](#crypto-web3) (9)
 - 🌍 [Global Equities / 美股与全球权益](#global-equities) (7)
 - 🛡️ [Portfolio & Risk / 组合与风控](#portfolio-risk) (2)
 
@@ -86,7 +86,7 @@ Install all: `./scripts/install_skill.sh china-markets --target claude`
 
 <a id="crypto-web3"></a>
 
-## 🪙 Crypto & Web3 / 加密与 Web3 (8)
+## 🪙 Crypto & Web3 / 加密与 Web3 (9)
 
 Install all: `./scripts/install_skill.sh crypto-web3 --target claude`
 
@@ -96,6 +96,7 @@ Install all: `./scripts/install_skill.sh crypto-web3 --target claude`
 | [`defillama-data`](crypto-web3/defillama-data/SKILL.md) (`defi-data`) | Standalone | Core reference for DefiLlama MCP tools. Maps DeFi questions to the correct tool call with proper parameters… | [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) | Upstream license |
 | [`defillama-flows`](crypto-web3/defillama-flows/SKILL.md) (`flows-and-events`) | Standalone | Guide for querying DeFi flow data and events using DefiLlama MCP tools. Covers bridge flows, ETF inflows/outflows, stablecoin supply… | [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) | Upstream license |
 | [`defillama-yields`](crypto-web3/defillama-yields/SKILL.md) (`yield-strategies`) | Standalone | Guide for querying DeFi yield and APY data using get_yield_pools. Covers pool filtering by token, chain, protocol, category… | [DefiLlama/defillama-skills](https://github.com/DefiLlama/defillama-skills) | Upstream license |
+| [`marsedge-perp-arbitrage`](crypto-web3/marsedge-perp-arbitrage/SKILL.md) | Standalone | Evaluate cross-CEX and CEX-vs-Perp-DEX perpetual futures spread mean-reversion, 8h-normalized funding carry, and 45-minute discrete… | [akgod/marsedge-mcp](https://github.com/akgod/marsedge-mcp) | MIT |
 | [`okx-dex-market`](crypto-web3/okx-dex-market/SKILL.md) | Standalone | Query read-only DEX token, market, signal, social, trenches, and WebSocket data… | [okx/onchainos-skills](https://github.com/okx/onchainos-skills) | MIT |
 | [`perp-funding-basis`](crypto-web3/perp-funding-basis/SKILL.md) | Standalone | Perpetual futures funding rate analysis and cash-carry basis trading — funding rate regimes, annualized basis signals, carry trade… | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Upstream license |
 | [`pine-debugger`](crypto-web3/pine-debugger/SKILL.md) | Standalone | Troubleshoots Pine Script issues and adds debugging capabilities. Use when scripts have errors or unexpected behavior. | [TradersPost/pinescript-agents](https://github.com/TradersPost/pinescript-agents) | Upstream license |

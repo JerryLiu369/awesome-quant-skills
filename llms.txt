@@ -6,7 +6,7 @@
 
 - Repository: https://github.com/JerryLiu369/awesome-quant-skills
 - Human guides: [README.md](README.md) (English) · [README.zh-CN.md](README.zh-CN.md) (中文)
-- Mirrored skills catalog: [skills/README.md](skills/README.md) (45 mirrored `SKILL.md` files)
+- Mirrored skills catalog: [skills/README.md](skills/README.md) (46 mirrored `SKILL.md` files)
 - Attribution & licenses: [NOTICE.md](NOTICE.md) · Safety policy: [SECURITY.md](SECURITY.md) · Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Own curation license: MIT. Mirrored skills under `skills/` retain their upstream licenses.
 
@@ -18,17 +18,17 @@
     - `types`: subset of `["skill", "mcp", "cli", "framework", "benchmark"]`
     - `auth_hint`: `"keyless" | "api_key" | "paid" | "broker_account" | "unspecified"`
   - `mirrored_skills[]`: `{install_id, frontmatter_name, category, path, upstream_url, license, standalone, companion_refs, description}`
-- **Compact single-file full dump**: Read [`llms-full.txt`](llms-full.txt) (all 361 entries + 45 mirrored skills in ~70 KB plain Markdown).
+- **Compact single-file full dump**: Read [`llms-full.txt`](llms-full.txt) (all 361 entries + 46 mirrored skills in ~70 KB plain Markdown).
 - **Regenerate & verify artifacts**: `python3 scripts/build_catalog.py` (`--check` fails if stale) and `python3 scripts/validate.py`.
 
-## Installing Mirrored Skills (45 Local Mirrors)
+## Installing Mirrored Skills (46 Local Mirrors)
 
 Mirrors live at `skills/<category>/<install_id>/SKILL.md` across 6 categories:
 `alpha-factors`, `backtesting-audit`, `china-markets`, `crypto-web3`, `global-equities`, `portfolio-risk`.
 Check `standalone` in `catalog.json` or `--list --json`: skills with `companion_refs` expect helper files upstream (see each file's `Imported from:` header).
 
 ```bash
-# Machine-readable list of all 45 mirrored skills (includes install_id, frontmatter_name, standalone)
+# Machine-readable list of all 46 mirrored skills (includes install_id, frontmatter_name, standalone)
 ./scripts/install_skill.sh --list --json
 
 # Install by directory name OR YAML frontmatter name (supports multiple items + --symlink)

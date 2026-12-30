@@ -5,7 +5,7 @@
 <h3>面向量化金融、系统化研究与算法交易的 Agent Skill 与 MCP 服务精选目录</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/%E9%95%9C%E5%83%8F%20skill-46-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-368-informative?style=flat-square">
 
 **适用于**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@
 
 | 板块 | 内容 | 条目 |
 |:--|:--|--:|
-| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 157 |
+| 🌐 [按垂直市场分类](#-按垂直市场分类) | 分地区的完整栈：中国 A 股与期货、加密与 DeFi、美股与全球股票 | 158 |
 | ⚙ [通用量化流水线](#-通用量化流水线) | 数据、因子、组合、回测审计与执行 skill | 96 |
 | 🔌 [量化 MCP 服务](#-量化-mcp-服务) | 行情、基本面与券商网关 MCP 服务 | 63 |
 | 🏗 [Skill 原生量化框架](#-skill-原生量化框架) | 拥有模块化 skill 架构的开源 agent 框架 | 31 |
@@ -55,7 +55,7 @@ flowchart LR
 
 ## 📦 内置 Skill 库
 
-本仓库同时是一个**量化 skill 包**：[`skills/`](skills/) 内直接镜像了 45 个 `SKILL.md` 文件，拷到你的 agent harness 即可用（各 harness 安装路径见快速上手）。两点说明：镜像只是 `SKILL.md` 单文件摘录——配套脚本和参考文档仍在上游（见各文件头的 `Imported from`）；且并非全部宽松许可：3 个属 GPL 系，1 个（`quant-buddy`）需要商业 API 后端。二次分发前请查 [NOTICE.md](NOTICE.md) 中的逐 skill 许可。
+本仓库同时是一个**量化 skill 包**：[`skills/`](skills/) 内直接镜像了 46 个 `SKILL.md` 文件，拷到你的 agent harness 即可用（各 harness 安装路径见快速上手）。两点说明：镜像只是 `SKILL.md` 单文件摘录——配套脚本和参考文档仍在上游（见各文件头的 `Imported from`）；且并非全部宽松许可：3 个属 GPL 系，1 个（`quant-buddy`）需要商业 API 后端。二次分发前请查 [NOTICE.md](NOTICE.md) 中的逐 skill 许可。
 
 - **中国 A 股与期货**：CTP API、PTrade、TqSdk、TDX、Wencai、CnInfo、AKQuant，另有 A 股过滤与期货工作流。
 - **Alpha 与因子**：论文因子挖掘、Alpha Zoo、CANSLIM 筛选。
@@ -80,7 +80,7 @@ flowchart LR
 ./scripts/install_skill.sh ctp-api --target claude
 # 一条命令安装多个 skill
 ./scripts/install_skill.sh ctp-api backtesting-bias-avoidance --target hermes
-# 以 JSON 输出全部 45 个本地镜像 skill 清单
+# 以 JSON 输出全部 46 个本地镜像 skill 清单
 ./scripts/install_skill.sh --list --json
 ```
 
@@ -111,7 +111,7 @@ flowchart LR
 
 **对号入座：** 想直接抄作业可跳到[场景化起步组合](#-场景化起步组合)，或按市场与环节浏览：A 股/期货 → [中国](#中国-a-股与境内期货) + [数据](#1-数据接入与行情) + [执行](#5-执行与订单路由)；crypto → [加密区](#加密与-web3-市场)；美股研究 → [美股区](#美股与全球股票) + [回测审计](#4-回测与安全审计)。
 
-**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 366 个条目与 45 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
+**Agent 原生入口：** 面向 AI 编程与投研智能体的机读索引 —— [`llms.txt`](llms.txt)（精简路由导航）、[`llms-full.txt`](llms-full.txt)（紧凑全量索引）、[`catalog.json`](catalog.json)（收录全部 366 个条目与 46 个镜像 Skill 的结构化注册表）、[`NOTICE.md`](NOTICE.md)（镜像与上游仓库及许可对照表；每份镜像 `SKILL.md` 均附带 `Imported from` 来源头）以及 `./scripts/install_skill.sh --list --json`（以 JSON 列出本地镜像 Skill）。
 
 ---
 
@@ -226,6 +226,7 @@ flowchart LR
 - [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - 面向 Claude Code（含插件）与 Codex 的双 `SKILL.md` 技能套件：涵盖 Hyperliquid 与 Lighter 行情数据查询，以及面向 Hyperliquid 永续合约的确定性 Rust 回测引擎（`0xbt`、Python 接口），内置手续费与资金费率、试验台账 deflated Sharpe、时钟相位检验、滚动验证、封存留出集与钱包风格反演，仅支持模拟盘不执行实盘下单（需 `OXARCHIVE_API_KEY`；免费档覆盖近 30 天，更长历史需付费方案）。
 - [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) - 面向 Kalshi 预测市场的端到端 MCP 服务器，默认运行于 Kalshi 沙盒环境，支持市场发现、结算规则 PDF 解析及订单管理（需配置 Kalshi 沙盒或生产 RSA 凭据）。
 - [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) - 本地 MCP 服务，聚合 CoinGecko、CoinMarketCap 与 DeFiLlama（协议 TVL、历史峰值、周期变动），无需外部 API Key。
+- [akgod/marsedge-mcp](https://github.com/akgod/marsedge-mcp) - 只读流式 HTTP 与 stdio MCP 服务、OpenAPI 3.0.3 网关及配套 SKILL.md，扫描 15 家 CEX 与 Perp DEX（覆盖加密资产与 7×24 链上美股永续）1 秒一档盘口价差及 1h-30d 同向历史均值偏离、8,900+ 合约 8h 归一化双向资金费率套利、45 分钟临期资费陷阱排雷与 4 腿扣费净利模拟，兼容 Claude Code、Codex、Cursor、OpenCode 与 Hermes（纯只读，免 API key；镜像于 `skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md`）。
 - [AlgoVaultLabs/crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - 多场所衍生品情报 MCP 服务，内置 20 个 Anthropic agent skill，扫描 7 家永续合约交易所的跨所资金费率套利。
 - [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) - 基于 Claude 的自托管 AI 交易终端，内置 121+ Skill，覆盖 Polymarket、Kalshi、Binance、Hyperliquid、Solana DEX 与 5 条 EVM 链并支持 x402 机器支付（需要 Anthropic/LLM 与交易所或钱包凭据）。
 - [apex-exec-labs/perp-preflight](https://github.com/apex-exec-labs/perp-preflight) - 零依赖 Python 3.10+ 永续合约实盘前只读诊断 CLI 与 `SKILL.md`，覆盖 Hyperliquid L1（SpotMeta #308、`unifiedAccount` #346、HIP-3 #341/#342、规范小数位、Agent 有效期）与 Bybit V5（东京节点延迟、时钟偏移、下架状态、十进制精度网格）（只读模式，无需 API 密钥或凭据）。

@@ -5,7 +5,7 @@
 <h3>Agent Skills &amp; MCP servers for quantitative finance, systematic research and algorithmic trading</h3>
 
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a> [![CI](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryLiu369/awesome-quant-skills/actions/workflows/ci.yml) [![GitHub stars](https://img.shields.io/github/stars/JerryLiu369/awesome-quant-skills?style=flat-square)](https://github.com/JerryLiu369/awesome-quant-skills) <a href="CONTRIBUTING.md"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square"></a><br>
-<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-45-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-367-informative?style=flat-square">
+<img alt="mirrored skills" src="https://img.shields.io/badge/mirrored%20skills-46-8A2BE2?style=flat-square"> <img alt="entries" src="https://img.shields.io/badge/entries-368-informative?style=flat-square">
 
 **Works with**: <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"> <img alt="Codex" src="https://img.shields.io/badge/Codex-10A37F?style=flat-square"> <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square"> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-2563EB?style=flat-square"> <img alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-E11D48?style=flat-square"> <img alt="Hermes" src="https://img.shields.io/badge/Hermes-7C3AED?style=flat-square">
 
@@ -24,7 +24,7 @@ Unlike legacy quant lists cluttered with abandoned libraries, this directory foc
 
 | Section | What you will find | Entries |
 |:--|:--|--:|
-| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 157 |
+| 🌐 [Vertical Market Stacks](#-vertical-market-stacks) | Region-specific stacks: China A-shares and futures, crypto and DeFi, US and global equities | 158 |
 | ⚙ [Universal Quant Pipeline](#-universal-quant-pipeline) | Data, alpha, portfolio, backtesting audit and execution skills | 96 |
 | 🔌 [Quant MCP Servers](#-quant-mcp-servers) | MCP servers for market feeds, fundamentals and broker gateways | 63 |
 | 🏗 [Skill-Native Quant Frameworks](#-skill-native-quant-frameworks) | Open-source agent frameworks with modular skill architectures | 31 |
@@ -55,7 +55,7 @@ flowchart LR
 
 ## 📦 Embedded Skills Library
 
-This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored directly inside [`skills/`](skills/), ready to copy into your agent harness (see Quickstart for per-harness install paths). Two caveats: mirrors are `SKILL.md`-only excerpts — helper scripts and reference docs stay upstream (see each file's `Imported from` header) — and most but not all are permissively licensed: three are GPL-family and one (`quant-buddy`) needs a commercial API backend. Check per-skill licenses in [NOTICE.md](NOTICE.md) before redistributing.
+This repository doubles as a **quant skill pack**: 46 `SKILL.md` files mirrored directly inside [`skills/`](skills/), ready to copy into your agent harness (see Quickstart for per-harness install paths). Two caveats: mirrors are `SKILL.md`-only excerpts — helper scripts and reference docs stay upstream (see each file's `Imported from` header) — and most but not all are permissively licensed: three are GPL-family and one (`quant-buddy`) needs a commercial API backend. Check per-skill licenses in [NOTICE.md](NOTICE.md) before redistributing.
 
 - **China A-Shares & Futures**: CTP API, PTrade, TqSdk, TDX, Wencai, CnInfo, AKQuant, plus A-share filters and futures workflows.
 - **Alpha & Factors**: Paper-derived factor mining, Alpha Zoo, CANSLIM screeners.
@@ -80,7 +80,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 ./scripts/install_skill.sh ctp-api --target claude
 # multi-skill install in one command
 ./scripts/install_skill.sh ctp-api backtesting-bias-avoidance --target hermes
-# machine-readable inventory of all 45 local mirrored skills
+# machine-readable inventory of all 46 local mirrored skills
 ./scripts/install_skill.sh --list --json
 ```
 
@@ -111,7 +111,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 
 **Find your stack:** jump to [Starter Stacks](#-starter-stacks) for curated bundles, or browse by market/stage: A-share / futures → [China](#china-a-shares--domestic-futures) + [Data](#1-data-ingestion--market-feeds) + [Execution](#5-execution--order-routing); crypto → [Crypto](#crypto--web3-markets); US equities → [US](#us--global-equities) + [Backtesting audit](#4-backtesting--safety-auditing).
 
-**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 366 entries + 45 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
+**Agent-Native Access:** machine-friendly entrypoints for AI coding and research agents — [`llms.txt`](llms.txt) (concise router), [`llms-full.txt`](llms-full.txt) (compact full index), [`catalog.json`](catalog.json) (structured machine-readable registry of all 366 entries + 46 mirrored skills), [`NOTICE.md`](NOTICE.md) (mirror-to-upstream license & source index; every mirrored `SKILL.md` also carries an `Imported from` header), and `./scripts/install_skill.sh --list --json` (local mirror inventory in JSON).
 
 ---
 
@@ -226,6 +226,7 @@ This repository doubles as a **quant skill pack**: 45 `SKILL.md` files mirrored 
 - [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) - Two `SKILL.md` skills (Claude Code plugin and Codex) combining a Hyperliquid and Lighter market-data query skill with a deterministic Rust backtesting engine (`0xbt`, Python API) for Hyperliquid perpetuals featuring fees, funding, trial-ledger deflated Sharpe, clock-phase checks, walk-forward validation, a sealed holdout, and wallet reverse-engineering; paper trading only, no live orders (requires `OXARCHIVE_API_KEY`; free tier covers the last 30 days, longer history is paid).
 - [9crusher/mcp-server-kalshi](https://github.com/9crusher/mcp-server-kalshi) - End-to-end Kalshi prediction-market MCP server that defaults to Kalshi's demo sandbox, supporting market discovery, settlement-rule PDF extraction (`pdf.py`), and order management for Claude Code and MCP agents (requires Kalshi demo or prod RSA credentials).
 - [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) - Local MCP server bundling CoinGecko, CoinMarketCap and DeFiLlama lookups (protocol TVL, ATH TVL, period changes) without requiring external API keys.
+- [akgod/marsedge-mcp](https://github.com/akgod/marsedge-mcp) - Read-only Streamable HTTP and stdio MCP server, OpenAPI 3.0.3 gateway, and companion SKILL.md scanning 1-second top-of-book perpetual spreads vs 1h-30d directional historical means, 8h-normalized bilateral funding carry across 8,900+ contracts on 15 CEX and Perp DEX venues (crypto and 24/7 tokenized US equities), imminent 45m discrete funding traps, and 4-leg after-fee net PnL across Claude Code, Codex, Cursor, OpenCode, and Hermes (read-only; no API key required; mirrored at `skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md`).
 - [AlgoVaultLabs/crypto-quant-signal-mcp](https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp) - Multi-venue derivatives intelligence MCP server with 20 pre-built Anthropic agent skills scanning cross-venue funding rate arbitrage across 7 perpetual exchanges.
 - [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) - Self-hosted Claude-powered AI trading terminal bundling 121+ skills across Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, and 5 EVM chains with x402 machine-to-machine payments (needs Anthropic/LLM and exchange or wallet credentials).
 - [apex-exec-labs/perp-preflight](https://github.com/apex-exec-labs/perp-preflight) - Zero-dependency Python 3.10+ pre-flight diagnostic CLI and `SKILL.md` for Hyperliquid L1 (SpotMeta #308, `unifiedAccount` #346, HIP-3 #341/#342, canonical decimals, agent TTLs) and Bybit V5 (Tokyo RTT, clock skew, delistings, Decimal grid) (read-only; no API keys or credentials required).

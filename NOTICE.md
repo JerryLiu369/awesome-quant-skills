@@ -60,6 +60,7 @@ project. The HTML comment header in each `SKILL.md` records its
 | `skills/crypto-web3/defillama-data/SKILL.md` | DefiLlama/defillama-skills | Retains upstream license — see source |
 | `skills/crypto-web3/defillama-flows/SKILL.md` | DefiLlama/defillama-skills | Retains upstream license — see source |
 | `skills/crypto-web3/defillama-yields/SKILL.md` | DefiLlama/defillama-skills | Retains upstream license — see source |
+| `skills/crypto-web3/marsedge-perp-arbitrage/SKILL.md` | akgod/marsedge-mcp | MIT |
 | `skills/crypto-web3/okx-dex-market/SKILL.md` | okx/onchainos-skills | MIT |
 | `skills/crypto-web3/perp-funding-basis/SKILL.md` | HKUDS/Vibe-Trading | Retains upstream license — see source |
 | `skills/crypto-web3/pine-debugger/SKILL.md` | TradersPost/pinescript-agents | Retains upstream license — see source |
